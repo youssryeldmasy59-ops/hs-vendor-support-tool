@@ -24,6 +24,19 @@
             window.FOOD_ITEMS_DICT = window.FOOD_ITEMS_DICT || {};
             window.FOOD_TERMS_DICT = window.FOOD_TERMS_DICT || {};
             window.FOOD_DESCS_DICT = window.FOOD_DESCS_DICT || {};
+
+            // Pre-seed Omar's Ground Truth Real Shadow Learning Memory
+            if (!localStorage.getItem('hs_learned_exemplars') || JSON.parse(localStorage.getItem('hs_learned_exemplars') || '[]').length < 9) {
+                fetch('omar_real_ground_truth_memory.json')
+                    .then(r => r.json())
+                    .then(d => {
+                        if (d && d.exemplars) {
+                            localStorage.setItem('hs_learned_exemplars', JSON.stringify(d.exemplars));
+                            window.HS_LEARNED_EXEMPLARS = d.exemplars;
+                        }
+                    })
+                    .catch(() => {});
+            }
         })();
     </script>
     <title>Hungerstation Vendor Support AI Suite v3.0 | المنصة الذكية لدعم الشركاء</title>
