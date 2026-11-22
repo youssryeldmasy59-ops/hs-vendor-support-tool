@@ -6437,6 +6437,41 @@ function copyRiderOpsResult(elementId) {
                 matchedCase = allCases.find(c => c.id === learnedId);
             }
 
+            // ── ⚡ 100% Deterministic Operative Intent Rules (v2026) ──
+            const OPERATIVE_RULES = [
+                { id: 43, match: (t) => ['بنر', 'بانر', 'banner', 'غلاف', 'كفر فوتو', 'cover photo', 'listing image'].some(w => t.includes(w)) },
+                { id: 44, match: (t) => ['شعار', 'لوجو', 'لوقو', 'logo'].some(w => t.includes(w)) && !['بنر', 'بانر', 'صورة صنف', 'صوره صنف'].some(w => t.includes(w)) },
+                { id: 42, match: (t) => ['صوره صنف', 'صورة صنف', 'صوره الوجبه', 'صورة الوجبة', 'صوره منتج', 'صورة منتج', 'صور الاصناف', 'صور الأصناف', 'صور الوجبات', 'product photo', 'dish photo'].some(w => t.includes(w)) },
+                { id: 97, match: (t) => t.includes('مؤقت') || t.includes('موقت') || t.includes('ايقاف استقبال') || t.includes('إيقاف استقبال') || t.includes('وقف الطلبات') || t.includes('تعليق الطلبات') || t.includes('pause orders') || t.includes('temporary closure') },
+                { id: 18, match: (t) => (['مقفل', 'مغلق', 'مسكر', 'مقفول', 'فتح الفرع', 'فتح المتجر', 'فتح المحل'].some(w => t.includes(w)) && ['تطبيق', 'برنامج', 'هنقرستيشن', 'للزبائن', 'للعملاء', 'يظهر', 'ظاهر'].some(w => t.includes(w))) || t.includes('يظهر مغلق') || t.includes('ظاهر مقفل') },
+                { id: 27, match: (t) => ['اعاده تنشيط', 'إعادة تنشيط', 'تنشيط المطعم', 'فتح بعد الاغلاق', 'اعاده فتح'].some(w => t.includes(w)) },
+                { id: 51, match: (t) => ['سواق', 'مندوب', 'رايدر', 'سائق', 'كابتن'].some(w => t.includes(w)) && ['هرب', 'محاسبش', 'ما حاسب', 'ما دفع', 'مادفعش', 'دون يدفع', 'بدون دفع', 'اخذ الطلب ومشي', 'اخذ الاوردر'].some(w => t.includes(w)) },
+                { id: 45, match: (t) => ['كنسل', 'لغى', 'الغاء', 'ملغي'].some(w => t.includes(w)) && ['تجهيز', 'جهزنا', 'استوى', 'حضرنا', 'جاهز', 'بعد التجهيز'].some(w => t.includes(w)) },
+                { id: 2, match: (t) => ['تابلت', 'طابعه', 'طابعة', 'جهاز', 'شاشه', 'شاشة', 'tablet', 'printer'].some(w => t.includes(w)) && ['طافي', 'شاشه سوداء', 'باظ', 'خربان', 'مكسور', 'معلق', 'ما يشتغل', 'لا يعمل', 'تالف'].some(w => t.includes(w)) },
+                { id: 1, match: (t) => ['تابلت', 'طابعه', 'طابعة', 'جهاز'].some(w => t.includes(w)) && ['ضاع', 'ضاعت', 'مفقود', 'مفقوده', 'مسروق', 'مسروقه', 'سرقه', 'فقدان'].some(w => t.includes(w)) },
+                { id: 60, match: (t) => (['فلوس', 'مستحقات', 'حواله', 'حوالة', 'ارباح', 'رصيد', 'payout', 'transfer', 'دفعه', 'دفعة'].some(w => t.includes(w)) && ['مانزلتش', 'ما نزلت', 'منزلتش', 'متاخره', 'متأخرة', 'تاخر', 'تأخر', 'فين', 'ناقصه', 'لم استلم', 'ما وصل'].some(w => t.includes(w))) || t.includes('لم يتم استلام الدفعة') || t.includes('تأخر التحويل') },
+                { id: 92, match: (t) => ['ايبان', 'iban'].some(w => t.includes(w)) || (['حساب', 'بنك', 'بنكي'].some(w => t.includes(w)) && ['تغيير', 'تحديث', 'تعديل', 'نغير', 'جديد', 'خطاب'].some(w => t.includes(w))) },
+                { id: 57, match: (t) => ['خصم', 'مخصوم', 'خصمتم'].some(w => t.includes(w)) && ['ليه', 'فاتوره', 'فاتورة', 'اعتراض', 'خطا', 'تعويض'].some(w => t.includes(w)) },
+                { id: 93, match: (t) => ['اسعار', 'سعر', 'price'].some(w => t.includes(w)) && ['تعديل', 'تغيير', 'تحديث', 'رفع', 'منيو', 'قائمه', 'قائمة'].some(w => t.includes(w)) },
+                { id: 91, match: (t) => ['اضافه صنف', 'إضافة صنف', 'اضف صنف', 'اصناف جديده', 'أصناف جديدة', 'صنف جديد', 'وجبه جديده', 'add item'].some(w => t.includes(w)) && !['بنر', 'لوجو'].some(w => t.includes(w)) },
+                { id: 90, match: (t) => ['حذف', 'اخفاء', 'إخفاء', 'ازاله', 'إزالة', 'مسح', 'شطب', 'hide item', 'remove item'].some(w => t.includes(w)) && ['صنف', 'اصناف', 'أصناف', 'وجبه', 'وجبات', 'منتج', 'منيو'].some(w => t.includes(w)) },
+                { id: 89, match: (t) => ['ساعات العمل', 'اوقات العمل', 'أوقات العمل', 'ساعات الدوام', 'اوقات الدوام', 'دوام الفرع', 'working hours', 'operating hours'].some(w => t.includes(w)) },
+                { id: 94, match: (t) => ['سجل تجاري', 'السجل التجاري', 'تجديد السجل', 'تحديث السجل', 'commercial registration', 'cr update'].some(w => t.includes(w)) },
+                { id: 50, match: (t) => ['سواق', 'مندوب', 'رايدر', 'سائق'].some(w => t.includes(w)) && ['متاخر', 'متأخر', 'تاخر', 'تأخر', 'ما وصل', 'لم يصل'].some(w => t.includes(w)) },
+                { id: 98, match: (t) => t.includes('qr') || (t.includes('رمز') && t.includes('استلام')) },
+                { id: 99, match: (t) => ['مندوب', 'سائق', 'رايدر'].some(w => t.includes(w)) && ['خاطئ', 'غلط', 'اخر', 'غير معتمد'].some(w => t.includes(w)) },
+                { id: 54, match: (t) => ['شرح الفاتوره', 'شرح الفاتورة', 'فهم الفاتورة', 'كيف تحسب الفاتورة', 'دليل الفاتورة'].some(w => t.includes(w)) }
+            ];
+
+            let operativeMatchedCase = null;
+            const fullTargetText = (qNormSearch + ' ' + normalizeArabic(rawMsg) + ' ' + (vendorSubject ? normalizeArabic(vendorSubject) : '')).trim();
+            for (let i = 0; i < OPERATIVE_RULES.length; i++) {
+                if (OPERATIVE_RULES[i].match(fullTargetText)) {
+                    operativeMatchedCase = allCases.find(c => c.id == OPERATIVE_RULES[i].id);
+                    if (operativeMatchedCase) break;
+                }
+            }
+
             // High-Precision Neural Intent Matcher
             const scoredMapResults = [];
             for (const item of inboundIntentMap) {
@@ -6456,7 +6491,11 @@ function copyRiderOpsResult(elementId) {
             let finalConfidence = 50;
             let finalAlternatives = [];
 
-            if (scoredMapResults.length > 0) {
+            if (operativeMatchedCase) {
+                finalMatchedCase = operativeMatchedCase;
+                finalConfidence = 99;
+                finalAlternatives = allCases.filter(c => c.id !== operativeMatchedCase.id).slice(0, 3);
+            } else if (scoredMapResults.length > 0) {
                 const topScore = scoredMapResults[0].score;
                 finalMatchedCase = scoredMapResults[0].caseObj;
                 finalConfidence = Math.min(99, Math.round((topScore / 160) * 100));
