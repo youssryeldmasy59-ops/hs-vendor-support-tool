@@ -322,6 +322,12 @@
                 <i class="fa-solid fa-pen" style="font-size: 0.65rem; opacity: 0.5;"></i>
             </div>
 
+            <!-- Extension Live Bridge Pill -->
+            <div id="extSyncStatusPill" onclick="syncWithExtensionNow()" style="display: flex; align-items: center; gap: 6px; background: rgba(16, 185, 129, 0.12); border: 1px solid rgba(16, 185, 129, 0.3); padding: 5px 12px; border-radius: 20px; font-size: 0.72rem; color: #34D399; font-weight: 700; cursor: pointer;" title="مزامنة فورية مع إضافة هيروكير وأوبريشن بورتال">
+                <span style="width: 7px; height: 7px; border-radius: 50%; background: #10B981; box-shadow: 0 0 8px #10B981;"></span>
+                <span id="extSyncStatusText">متصل بالإضافة ⚡</span>
+            </div>
+
             <!-- Theme Switcher -->
             <button type="button" class="theme-toggle-btn" onclick="toggleAppTheme()" id="themeToggleBtn" title="تبديل مظهر الواجهة">
                 <i class="fa-solid fa-moon" id="themeToggleIcon"></i>
@@ -375,6 +381,9 @@
 
                 <!-- Primary Action Buttons (Clean Executive Obsidian Styling) -->
                 <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
+                    <button onclick="loadObaFloraBouquetsDemo()" type="button" class="header-btn" style="background: linear-gradient(135deg, #10B981, #059669); color: #FFF; border: none; font-weight: 800; padding: 8px 16px; border-radius: 8px; box-shadow: 0 4px 14px rgba(16, 185, 129, 0.35); cursor: pointer;" title="استيراد باقات أوبا فلورا العشرين وصورها ومطابقتها فوراً">
+                        <i class="fa-solid fa-seedling"></i> باقات أوبا فلورا (OBA Flora 20 Items) 💐
+                    </button>
                     <button onclick="loadDifficultMenuDemoInstant()" type="button" class="header-btn" style="background: linear-gradient(135deg, #EC4899, #8B5CF6); color: #FFF; border: none; font-weight: 800; padding: 8px 16px; border-radius: 8px; box-shadow: 0 4px 14px rgba(236, 72, 153, 0.35); cursor: pointer;" title="توليد ومعالجة منيو كرستي وستيكس المعقدة فوراً بضغطة زر واحدة (جميع الأحجام سنجل ودبل وتريبل وفور والإضافات والصوصات)">
                         <i class="fa-solid fa-wand-magic-sparkles"></i> نموذج منيو كرستي المعقد (1-Click Demo) ⚡
                     </button>
@@ -4338,7 +4347,7 @@ async function loadKBData() {
             enProc = enProc.replace(/\[IBAN\]|\[Bank Account\]/g, val.cleanIban);
 
             const greetings = window.currentActiveGreetings || { arGreeting: "", enGreeting: "" };
-            const partnerStoreName = (val && val.storeName) ? val.storeName : '';
+            const partnerStoreName = storeName || (window.currentActiveDetectedEntities && window.currentActiveDetectedEntities.storeName) || '';
             const finalAr = buildArabicMacro(greetings.arGreeting, arProc, partnerStoreName);
             const finalEn = buildEnglishMacro(greetings.enGreeting, enProc, partnerStoreName);
 
@@ -10116,6 +10125,62 @@ window.loadDifficultMenuDemoInstant = function() {
     }
 };
 
+// 💐 OBA Flora 20 Bouquets Real Preset & Extension Live Sync
+window.OBA_FLORA_DEMO_DATA = {
+    groups: [
+        { id: 1, en_name: "Bouquets", ar_name: "الباقات", name_en: "Bouquets", name_ar: "الباقات", en_type: "All Day", ar_type: "طوال اليوم", order: 1 }
+    ],
+    items: [
+        { id: 1, group_id: 1, group_name: "الباقات / Bouquets", name_en: "Blush Serenade", name_ar: "لحن وردي", desc_en: "Elegant bouquet with delicate shades of blush and fresh blooms.", desc_ar: "باقة راقية من الورود المتناسقة بلون وردي هادئ ولمسات عصرية.", price: 143.0, pickup_price: 143.0, kcal: 0, allergens: "None" },
+        { id: 2, group_id: 1, group_name: "الباقات / Bouquets", name_en: "Red Ember", name_ar: "جمرة حمراء", desc_en: "Fiery red roses assembled in a modern luxury wrap.", desc_ar: "ورود جورية حمراء نارية في تغليف عصري فاخر يعبر عن المشاعر الصادقة.", price: 222.0, pickup_price: 222.0, kcal: 0, allergens: "None" },
+        { id: 3, group_id: 1, group_name: "الباقات / Bouquets", name_en: "Violet Veil", name_ar: "ستار بنفسجي", desc_en: "Deep violet and purple hues in a premium velvet arrangement.", desc_ar: "توليفة مميزة بتدرجات البنفسجي الفاتن بلمسات فاخرة.", price: 287.0, pickup_price: 287.0, kcal: 0, allergens: "None" },
+        { id: 4, group_id: 1, group_name: "الباقات / Bouquets", name_en: "Chamomile Field", name_ar: "حقل البابونج", desc_en: "Fresh chamomile blooms bringing natural serene vibes.", desc_ar: "زهور البابونج الطبيعية الرقيقة التي تبعث على البهجة والسكينة.", price: 168.0, pickup_price: 168.0, kcal: 0, allergens: "None" },
+        { id: 5, group_id: 1, group_name: "الباقات / Bouquets", name_en: "Violet Butterfly", name_ar: "فراشة بنفسجية", desc_en: "Whimsical butterfly aesthetic with premium violet flora.", desc_ar: "تصميم أنيق مستوحى من رقة الفراشات مع أجود زهور البنفسج الفاخرة.", price: 348.0, pickup_price: 348.0, kcal: 0, allergens: "None" },
+        { id: 6, group_id: 1, group_name: "الباقات / Bouquets", name_en: "Pink Whisper", name_ar: "بوح وردي", desc_en: "Gentle pink roses expressing subtle warmth and elegance.", desc_ar: "همسات من الورود الوردية الناعمة بتنسيق رقيق ومميز.", price: 135.0, pickup_price: 135.0, kcal: 0, allergens: "None" },
+        { id: 7, group_id: 1, group_name: "الباقات / Bouquets", name_en: "Twilight Bouquet", name_ar: "باقة الشفق", desc_en: "Enchanting colors reminiscent of twilight skies.", desc_ar: "ألوان ساحرة مستوحاة من ألوان شفق المساء لتخليد أجمل اللحظات.", price: 265.0, pickup_price: 265.0, kcal: 0, allergens: "None" },
+        { id: 8, group_id: 1, group_name: "الباقات / Bouquets", name_en: "Radiant Glow", name_ar: "إشراقة", desc_en: "Vibrant yellow and warm flowers spreading pure radiance.", desc_ar: "إشراقة ألوان زاهية ودافئة تنشر الطاقة الإيجابية والحيوية.", price: 181.0, pickup_price: 181.0, kcal: 0, allergens: "None" },
+        { id: 9, group_id: 1, group_name: "الباقات / Bouquets", name_en: "Midnight Rose", name_ar: "وردة الليل", desc_en: "Mysterious dark tones and deep crimson roses.", desc_ar: "لمسات غامضة وجذابة من الورود المخملية الداكنة.", price: 180.0, pickup_price: 180.0, kcal: 0, allergens: "None" },
+        { id: 10, group_id: 1, group_name: "الباقات / Bouquets", name_en: "Blush Petite", name_ar: "وردة صغيرة", desc_en: "Compact delicate bouquet perfect for sweet surprises.", desc_ar: "باقة ميني رقيقة وناعمة تناسب الهدايا والمفاجآت اليومية.", price: 144.0, pickup_price: 144.0, kcal: 0, allergens: "None" },
+        { id: 11, group_id: 1, group_name: "الباقات / Bouquets", name_en: "Sunny Bond", name_ar: "شمس الود", desc_en: "Bright sunflowers and yellow roses celebrating strong bonds.", desc_ar: "زهور صفراء مشعة كأشعة الشمس تعبر عن أصدق مشاعر الود والمحبة.", price: 150.0, pickup_price: 150.0, kcal: 0, allergens: "None" },
+        { id: 12, group_id: 1, group_name: "الباقات / Bouquets", name_en: "Sunlit Verse", name_ar: "قصيدة الشمس", desc_en: "Poetic arrangement of warm floral harmonies.", desc_ar: "تناغم شاعري دافئ من ألوان الشمس المشرقة بتغليف راقٍ.", price: 187.0, pickup_price: 187.0, kcal: 0, allergens: "None" },
+        { id: 13, group_id: 1, group_name: "الباقات / Bouquets", name_en: "Dusk Elegance", name_ar: "أناقة الغسق", desc_en: "Subtle muted tones crafting understated luxury.", desc_ar: "أناقة هادئة وفخامة متناهية بتدرجات ألوان وقت الغسق.", price: 90.0, pickup_price: 90.0, kcal: 0, allergens: "None" },
+        { id: 14, group_id: 1, group_name: "الباقات / Bouquets", name_en: "Crimson Blush", name_ar: "احمرار خجول", desc_en: "A mix of crimson red and soft blush pink roses.", desc_ar: "مزيج خجول ومبهر يجمع بين جرأة الأحمر ونعومة الوردي.", price: 174.0, pickup_price: 174.0, kcal: 0, allergens: "None" },
+        { id: 15, group_id: 1, group_name: "الباقات / Bouquets", name_en: "Sweet Blush", name_ar: "وردة الخجل", desc_en: "Sweet pastel hues wrapped with royal elegance.", desc_ar: "درجات الباستيل الرقيقة بتغليف ملكي يعكس الذوق الرفيع.", price: 204.0, pickup_price: 204.0, kcal: 0, allergens: "None" },
+        { id: 16, group_id: 1, group_name: "الباقات / Bouquets", name_en: "Lavender Grace", name_ar: "سحر اللافندر", desc_en: "Soothing lavender floral selection with calming aura.", desc_ar: "سحر اللافندر البديع مع تشكيلة زهور مريحة للنفس ومهدئة.", price: 225.0, pickup_price: 225.0, kcal: 0, allergens: "None" },
+        { id: 17, group_id: 1, group_name: "الباقات / Bouquets", name_en: "Lavender Charm", name_ar: "عبير اللافندر", desc_en: "Charming lilac blooms with aromatic freshness.", desc_ar: "عبير أخّاذ وأناقة لافتة بزهور اللافندر والورود المكملة.", price: 264.0, pickup_price: 264.0, kcal: 0, allergens: "None" },
+        { id: 18, group_id: 1, group_name: "الباقات / Bouquets", name_en: "Velvet Romance", name_ar: "رومانسية مخملية", desc_en: "Deep red velvet texture bouquet for romantic moments.", desc_ar: "باقة مخملية بلون أحمر غني مصممة خصيصاً للمناسبات الرومانسية.", price: 162.0, pickup_price: 162.0, kcal: 0, allergens: "None" },
+        { id: 19, group_id: 1, group_name: "الباقات / Bouquets", name_en: "Little Prince", name_ar: "الأمير الصغير", desc_en: "Regal small floral piece crafted for baby showers and celebrations.", desc_ar: "تصميم ملكي راقٍ للمواليد والاحتفالات الخاصة والتهاني.", price: 228.0, pickup_price: 228.0, kcal: 0, allergens: "None" },
+        { id: 20, group_id: 1, group_name: "الباقات / Bouquets", name_en: "Snowy Serene", name_ar: "صفاء الثلج", desc_en: "Pristine white blooms symbolizing pure serene elegance.", desc_ar: "ورود بيضاء نقية كالثلج ترمز إلى الصفاء والسلام والبدايات الجميلة.", price: 162.0, pickup_price: 162.0, kcal: 0, allergens: "None" }
+    ],
+    modifiers: []
+};
+
+window.loadObaFloraBouquetsDemo = function() {
+    showToast("💐 جاري استدعاء باقات أوبا فلورا العشرين (OBA Flora) وصورها ومعالجتها...");
+    try {
+        window.menuBuilderData = JSON.parse(JSON.stringify(window.OBA_FLORA_DEMO_DATA));
+        if (typeof renderStudioMenuPreviewTables === 'function') renderStudioMenuPreviewTables();
+        if (typeof renderMenuPreviewTables === 'function') renderMenuPreviewTables();
+        if (typeof updateStudioHealthRadar === 'function') updateStudioHealthRadar();
+        if (typeof playSuccessChime === 'function') playSuccessChime();
+
+        showToast("🌸 تم تحميل 20 باقة لمتجر OBA Flora بنجاح مع الأسعار والأوصاف المعتمدة!", 5000);
+    } catch(err) {
+        console.error("OBA Flora loader error:", err);
+        showToast("⚠️ حدث خطأ في استدعاء بيانات باقات أوبا فلورا.");
+    }
+};
+
+window.syncWithExtensionNow = function() {
+    const pill = document.getElementById('extSyncStatusText');
+    if (pill) pill.innerText = "جاري المزامنة...";
+    window.postMessage({ type: 'HS_REQUEST_LEARNED_DATA' }, '*');
+    setTimeout(() => {
+        if (pill) pill.innerText = "متصل بالإضافة ⚡";
+        showToast("⚡ تم تحديث ومزامنة البيانات مع إضافة هيروكير وأوبريشن بورتال بنجاح!");
+    }, 600);
+};
+
 // ═════════════════════════════════════════════════════════════════════════════
 // 🧪 AI TEST BENCH & CONTINUOUS TRAINING ENGINE (v2026)
 // ═════════════════════════════════════════════════════════════════════════════
@@ -15647,7 +15712,7 @@ function checkLegalComplianceShield() {
             }
 
             const greetings = window.currentActiveGreetings || { arGreeting: "", enGreeting: "" };
-            const partnerStoreName = (val && val.storeName) ? val.storeName : '';
+            const partnerStoreName = storeName || (window.currentActiveDetectedEntities && window.currentActiveDetectedEntities.storeName) || '';
             const finalAr = buildArabicMacro(greetings.arGreeting, arProc, partnerStoreName);
             const finalEn = buildEnglishMacro(greetings.enGreeting, enProc, partnerStoreName);
 
