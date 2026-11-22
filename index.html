@@ -373,6 +373,20 @@
         </button>
     </div>
 
+    <!-- 🤖 Autonomous Watcher Live Bridge Bar -->
+    <div id="watcherLiveBar" style="background: linear-gradient(135deg, rgba(6, 182, 212, 0.12), rgba(14, 116, 144, 0.08)); border-bottom: 1px solid rgba(6, 182, 212, 0.35); padding: 9px 24px; display: flex; justify-content: space-between; align-items: center; font-size: 0.78rem; color: #E2E8F0; font-family: 'Cairo', system-ui, sans-serif;">
+        <div style="display: flex; align-items: center; gap: 8px;">
+            <span style="width: 8px; height: 8px; border-radius: 50%; background: #06B6D4; box-shadow: 0 0 10px #06B6D4; display: inline-block;"></span>
+            <span>🤖 <strong>المراقب الآلي الذكي (Auto-Watcher):</strong> رصد تذكرة متجر <strong id="watcherBarStoreName" style="color: #FCD34D;">OBA Flora (فرع Hamra #199619)</strong> — <span id="watcherBarItemsDesc" style="color: #67E8F9;">20 باقة ورد معتمدة بالأسعار والصور</span></span>
+        </div>
+        <div style="display: flex; align-items: center; gap: 10px;">
+            <button onclick="loadObaFloraBouquetsDemo(); switchMainWorkspace('MENU_BUILDER');" style="background: linear-gradient(135deg, #10B981, #059669); color: #FFF; border: none; padding: 5px 14px; border-radius: 8px; font-weight: 800; font-size: 0.74rem; cursor: pointer; box-shadow: 0 2px 10px rgba(16, 185, 129, 0.35);">
+                🌸 فتح وتعديل في Menu Studio
+            </button>
+            <button onclick="document.getElementById('watcherLiveBar').style.display='none'" style="background: none; border: none; color: #94A3B8; cursor: pointer; font-size: 0.85rem;" title="إخفاء">✕</button>
+        </div>
+    </div>
+
         <!-- 🍽️ DEDICATED MENU BUILDER STUDIO WORKSPACE -->
     <div id="menuStudioWorkspace" style="display: none; max-width: 1480px; margin: 16px auto; padding: 0 20px;">
         <div style="background: var(--bg-card, #101422); border: 1px solid var(--border, rgba(255,255,255,0.08)); border-radius: 16px; padding: 24px; color: var(--text-main, #FFF); box-shadow: 0 20px 50px rgba(0,0,0,0.5);">
