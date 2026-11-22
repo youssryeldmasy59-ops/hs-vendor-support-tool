@@ -3860,30 +3860,130 @@ async function loadKBData() {
 
         function updateLearnedCount() {
             const badge = document.getElementById('learnedRulesCountBadge');
-            if (badge) badge.innerText = `ذاكرة التعلم (${learnedRules.length})`;
+            const shadowEx = safeJsonParse('hs_learned_exemplars', []);
+            const shadowVals = safeJsonParse('hs_recent_validations', []);
+            if (badge) {
+                if (shadowEx.length > 0) {
+                    badge.innerHTML = `<i class="fa-solid fa-brain"></i> ذاكرة عمر (${shadowEx.length} هيروكير • ${shadowVals.length} بورتال)`;
+                    badge.style.borderColor = '#10B981';
+                    badge.style.color = '#34D399';
+                } else {
+                    badge.innerHTML = `<i class="fa-solid fa-brain"></i> ذاكرة التعلم (${learnedRules.length})`;
+                }
+            }
+        }
+
+        window.addEventListener('hs-exemplars-synced', (e) => {
+            updateLearnedCount();
+            if (typeof showToast === 'function') {
+                showToast(`🔄 تم تحديث ذاكرة عمر: ${e.detail.count || 0} رد معتمد تم رصده!`);
+            }
+        });
+
+        let currentLearningModalTab = 'herocare';
+
+        function switchLearningModalTab(tab) {
+            currentLearningModalTab = tab;
+            showLearningModal();
+        }
+
+        function requestExtensionSyncNow() {
+            window.postMessage({ type: 'HS_REQUEST_LEARNED_DATA' }, '*');
+            if (typeof showToast === 'function') {
+                showToast("🔄 جاري طلب المزامنة مع إضافة المتصفح...");
+            }
+            setTimeout(showLearningModal, 600);
+        }
+
+        function removeShadowExemplar(idx) {
+            const list = safeJsonParse('hs_learned_exemplars', []);
+            list.splice(idx, 1);
+            localStorage.setItem('hs_learned_exemplars', JSON.stringify(list));
+            updateLearnedCount();
+            showLearningModal();
+            if (typeof showToast === 'function') showToast("تم حذف الرد المعتمد من الذاكرة.");
         }
 
         function showLearningModal() {
             const modal = document.getElementById('learningMemoryModal');
             const container = document.getElementById('learnedRulesList');
-            if (learnedRules.length === 0) {
-                container.innerHTML = `<div style="color: var(--text-muted); padding: 20px;">الذاكرة الذاتية نشطة وتتعلم تلقائياً مع كل تذكرة واستفسار يدخله الموظفون.</div>`;
-            } else {
-                let html = '';
-                learnedRules.forEach((r, idx) => {
-                    html += `
-                        <div class="history-item" style="flex-direction: column; align-items: flex-start; gap: 8px;">
-                            <div style="display: flex; justify-content: space-between; width: 100%;">
-                                <strong style="color: var(--primary);"><i class="fa-solid fa-brain"></i> كلمات الاستفسار: ${r.keywords} (${r.count || 1} مرة)</strong>
-                                <span style="font-size: 0.75rem; color: var(--text-muted);">${r.date} • الموظف: ${r.savedBy}</span>
-                            </div>
-                            <div style="font-size: 0.8rem; background: rgba(0,0,0,0.3); padding: 8px; border-radius: 6px; width: 100%; white-space: pre-wrap;">${r.correctedBody}</div>
-                            <button onclick="removeLearnedRule(${idx})" style="background: none; border: none; color: #EF4444; font-size: 0.75rem; cursor: pointer;"><i class="fa-solid fa-trash"></i> حذف هذا التدريب</button>
+            const shadowEx = safeJsonParse('hs_learned_exemplars', []);
+            const shadowVals = safeJsonParse('hs_recent_validations', []);
+
+            let navHtml = `
+                <div style="display: flex; gap: 8px; margin-bottom: 12px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px;">
+                    <button class="btn-copy" onclick="switchLearningModalTab('herocare')" style="flex: 1; padding: 7px 10px; background: ${currentLearningModalTab === 'herocare' ? 'rgba(16, 185, 129, 0.25)' : 'transparent'}; border-color: ${currentLearningModalTab === 'herocare' ? '#10B981' : 'rgba(255,255,255,0.1)'}; color: ${currentLearningModalTab === 'herocare' ? '#34D399' : '#94A3B8'}; font-weight: 700; font-size: 0.8rem; cursor: pointer;">
+                        🎓 ردود عمر المعتمدة من هيروكير (${shadowEx.length})
+                    </button>
+                    <button class="btn-copy" onclick="switchLearningModalTab('manual')" style="flex: 1; padding: 7px 10px; background: ${currentLearningModalTab === 'manual' ? 'rgba(59, 130, 246, 0.25)' : 'transparent'}; border-color: ${currentLearningModalTab === 'manual' ? '#3B82F6' : 'rgba(255,255,255,0.1)'}; color: ${currentLearningModalTab === 'manual' ? '#60A5FA' : '#94A3B8'}; font-weight: 700; font-size: 0.8rem; cursor: pointer;">
+                        ⚙️ القواعد المكتسبة اليدوية (${learnedRules.length})
+                    </button>
+                    <button onclick="requestExtensionSyncNow()" style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.2); color: #FFF; border-radius: 6px; padding: 7px 12px; font-size: 0.75rem; cursor: pointer;" title="مزامنة فورية">
+                        🔄 مزامنة
+                    </button>
+                </div>
+            `;
+
+            let bodyHtml = '';
+
+            if (currentLearningModalTab === 'herocare') {
+                if (shadowEx.length === 0) {
+                    bodyHtml = `
+                        <div style="color: var(--text-muted); padding: 30px 10px; text-align: center; line-height: 1.6;">
+                            لم يتم رصد ردود مرسلة من هيروكير حتى الآن.<br>
+                            عندما تقوم بالرد على التذاكر وإرسالها في <strong>HeroCare</strong>، ستقوم الأداة بمذاكرتها وتخزينها كمرجع ذهبي هنا تلقائياً! 🚀
                         </div>
                     `;
-                });
-                container.innerHTML = html;
+                } else {
+                    shadowEx.forEach((exp, idx) => {
+                        const vals = exp.portalValidations || [];
+                        let valBadges = '';
+                        vals.forEach(v => {
+                            valBadges += `<span style="font-size: 0.65rem; background: rgba(59, 130, 246, 0.15); border: 1px solid rgba(59, 130, 246, 0.3); color: #93C5FD; padding: 2px 6px; border-radius: 4px; margin-left: 4px;">🔍 ${v.portal}: ${v.query || v.type}</span>`;
+                        });
+
+                        bodyHtml += `
+                            <div class="history-item" style="flex-direction: column; align-items: flex-start; gap: 8px; margin-bottom: 10px; background: rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 10px;">
+                                <div style="display: flex; justify-content: space-between; width: 100%; align-items: center;">
+                                    <strong style="color: #FCD34D; font-size: 0.85rem;"><i class="fa-solid fa-envelope-open-text"></i> ${exp.ticketSubject || 'تذكرة بدون عنوان'}</strong>
+                                    <span style="font-size: 0.72rem; color: var(--text-muted);">${exp.timestamp ? new Date(exp.timestamp).toLocaleDateString('ar-EG') : 'مؤخراً'}</span>
+                                </div>
+                                <div style="display: flex; gap: 8px; font-size: 0.72rem; color: #34D399; flex-wrap: wrap;">
+                                    ${exp.storeName ? `<span>🏪 المتجر: <strong>${exp.storeName}</strong></span>` : ''}
+                                    ${exp.orderId ? `<span>📦 طلب: <strong>#${exp.orderId}</strong></span>` : ''}
+                                    ${exp.contactReason ? `<span>🏷️ سبب الإغلاق: <em>${exp.contactReason}</em></span>` : ''}
+                                </div>
+                                ${valBadges ? `<div style="display: flex; flex-wrap: wrap; gap: 4px; margin-top: 2px;">${valBadges}</div>` : ''}
+                                <div style="font-size: 0.78rem; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06); padding: 8px 10px; border-radius: 6px; width: 100%; white-space: pre-wrap; color: #E2E8F0; line-height: 1.5;">${exp.sentReply}</div>
+                                <div style="display: flex; justify-content: space-between; width: 100%; align-items: center; margin-top: 4px;">
+                                    <span style="font-size: 0.7rem; color: #10B981;">✅ معتمد من عمر في هيروكير</span>
+                                    <button onclick="removeShadowExemplar(${idx})" style="background: none; border: none; color: #EF4444; font-size: 0.72rem; cursor: pointer;"><i class="fa-solid fa-trash"></i> حذف من الذاكرة</button>
+                                </div>
+                            </div>
+                        `;
+                    });
+                }
+            } else {
+                if (learnedRules.length === 0) {
+                    bodyHtml = `<div style="color: var(--text-muted); padding: 20px;">لا توجد قواعد يدوية محفوظة حالياً.</div>`;
+                } else {
+                    learnedRules.forEach((r, idx) => {
+                        bodyHtml += `
+                            <div class="history-item" style="flex-direction: column; align-items: flex-start; gap: 8px; margin-bottom: 10px;">
+                                <div style="display: flex; justify-content: space-between; width: 100%;">
+                                    <strong style="color: var(--primary);"><i class="fa-solid fa-brain"></i> كلمات الاستفسار: ${r.keywords} (${r.count || 1} مرة)</strong>
+                                    <span style="font-size: 0.75rem; color: var(--text-muted);">${r.date} • الموظف: ${r.savedBy}</span>
+                                </div>
+                                <div style="font-size: 0.8rem; background: rgba(0,0,0,0.3); padding: 8px; border-radius: 6px; width: 100%; white-space: pre-wrap;">${r.correctedBody}</div>
+                                <button onclick="removeLearnedRule(${idx})" style="background: none; border: none; color: #EF4444; font-size: 0.75rem; cursor: pointer;"><i class="fa-solid fa-trash"></i> حذف هذا التدريب</button>
+                            </div>
+                        `;
+                    });
+                }
             }
+
+            container.innerHTML = navHtml + bodyHtml;
+
             if (modal) {
                 modal.style.display = 'flex';
                 modal.classList.add('active');
@@ -6436,10 +6536,36 @@ function copyRiderOpsResult(elementId) {
             let matchedIntentCase = null;
             let detectedCases = [];
             let matchedCase = null;
-            // Check Built-in Neural Adaptive Memory first!
-            const learnedId = getBuiltInLearnedCaseId(fullSearchText);
-            if (learnedId) {
-                matchedCase = allCases.find(c => c.id === learnedId);
+            // 0. Check Omar's Ground Truth Learned Exemplars (from HeroCare Shadow Learning)
+            let shadowExemplarMatch = null;
+            const shadowExemplars = safeJsonParse('hs_learned_exemplars', []);
+            if (shadowExemplars && shadowExemplars.length > 0) {
+                const qWords = qNormSearch.split(/\s+/).filter(w => w.length > 2);
+                let highestOverlap = 0;
+                for (let exp of shadowExemplars) {
+                    const expText = normalizeArabic((exp.ticketSubject || '') + ' ' + (exp.ticketQuery || ''));
+                    let overlap = 0;
+                    for (let w of qWords) {
+                        if (expText.includes(w)) overlap++;
+                    }
+                    const ratio = qWords.length > 0 ? (overlap / qWords.length) : 0;
+                    if (ratio >= 0.55 && overlap >= 2 && ratio > highestOverlap) {
+                        highestOverlap = ratio;
+                        shadowExemplarMatch = exp;
+                    }
+                }
+            }
+            if (shadowExemplarMatch) {
+                const targetCaseFromExp = allCases.find(c => c.id == shadowExemplarMatch.matchedCaseId);
+                matchedCase = targetCaseFromExp || allCases[0];
+                window._currentLearnedExemplar = shadowExemplarMatch;
+            } else {
+                window._currentLearnedExemplar = null;
+                // Check Built-in Neural Adaptive Memory
+                const learnedId = getBuiltInLearnedCaseId(fullSearchText);
+                if (learnedId) {
+                    matchedCase = allCases.find(c => c.id === learnedId);
+                }
             }
 
             // ── ⚡ 100% Deterministic Operative Intent Rules (v2026) ──
@@ -6889,7 +7015,25 @@ ${invoiceGuideHtml || ""}
             let finalArMacro = buildArabicMacro(greetings.arGreeting, arProcText, partnerStoreName);
             let aiBadgeNotice = `<div style="background: rgba(16, 185, 129, 0.12); border: 1.5px solid #10B981; color: #059669; padding: 7px 12px; border-radius: 8px; font-size: 0.8rem; font-weight: 800; margin-bottom: 10px; display: flex; align-items: center; gap: 6px;"><i class="fa-solid fa-certificate" style="color: #10B981;"></i> الرد المعتمد الرسمي من قاعدة المعرفة (KnowledgeOwl Inbound KB) ✅</div>`;
             
-            if (aiOverrideText) {
+            if (window._currentLearnedExemplar) {
+                let learnedText = window._currentLearnedExemplar.sentReply;
+                if (partnerStoreName) {
+                    learnedText = learnedText.replace(/\([^\)]+\)/, `(${partnerStoreName})`);
+                }
+                if (detectedEntities && detectedEntities.orderId) {
+                    learnedText = learnedText.replace(/#\d{5,12}/g, `#${detectedEntities.orderId}`);
+                }
+                finalArMacro = learnedText;
+                aiBadgeNotice = `
+                    <div style="background: rgba(16, 185, 129, 0.18); border: 1.5px solid #10B981; color: #34D399; padding: 10px 14px; border-radius: 10px; font-size: 0.82rem; font-weight: 800; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; gap: 8px;">
+                        <div style="display: flex; align-items: center; gap: 8px;">
+                            <i class="fa-solid fa-graduation-cap" style="font-size: 1.3rem; color: #FCD34D;"></i>
+                            <span><strong>مرجع ذهبي معتمد من عمر في هيروكير 🎓:</strong> تم استرجاع أسلوب وصيغة الرد التي أرسلها عمر سابقاً لتذكرة مماثلة وتخصيصها لهذا الشريك.</span>
+                        </div>
+                        <span style="background: #10B981; color: #000; font-size: 0.7rem; padding: 2px 8px; border-radius: 4px; font-weight: 900;">Ground Truth 100%</span>
+                    </div>
+                `;
+            } else if (aiOverrideText) {
                 finalArMacro = aiOverrideText;
             }
             const arMacro = finalArMacro;
