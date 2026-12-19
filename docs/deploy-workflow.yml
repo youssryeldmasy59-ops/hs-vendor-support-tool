@@ -1,0 +1,19 @@
+# Replace .github/workflows/deploy.yml with this file.
+# The current workflow has a plaintext SURGE_TOKEN committed in a public repo
+# (rotate it first) and broken env indentation, so deploys fail auth.
+name: Deploy to Surge
+on:
+  push:
+    branches: [main]
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install surge
+        run: npm install -g surge
+      - name: Deploy
+        run: surge . https://hs-vendor-support-suite.surge.sh
+        env:
+          SURGE_LOGIN: ${{ secrets.SURGE_LOGIN }}
+          SURGE_TOKEN: ${{ secrets.SURGE_TOKEN }}
