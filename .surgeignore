@@ -7,3 +7,11 @@
 *.md
 .github
 Delivery
+!ai_smart_support.js
+!knowledge_base.json
+!omar_real_ground_truth_memory.json
+*.zip
+kb_data.json
+api/
+api_proxy/
+docs/

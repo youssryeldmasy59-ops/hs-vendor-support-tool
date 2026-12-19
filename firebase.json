@@ -5,7 +5,15 @@
     "ignore": [
       "firebase.json",
       "**/.*",
-      "**/node_modules/**"
+      "**/node_modules/**",
+      "**/*.py",
+      "**/*.zip",
+      "kb_data.json",
+      "api/**",
+      "api_proxy/**",
+      ".github/**",
+      "docs/**",
+      "README.md"
     ]
   }
 }
