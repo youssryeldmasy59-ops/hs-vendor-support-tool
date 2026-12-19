@@ -17,9 +17,10 @@ Status 2026-12-19: duplicate-ID item re-audited — 0 duplicate IDs in static HT
 textual repeats live in JS template strings that replace the static block, or in mutually
 exclusive branches. CI now guards static duplicates. `escapeHtml()` added and applied to
 user/KB-derived innerHTML interpolations; SRI hashes pinned on all three CDN libs.
-Open decision: `omar_real_ground_truth_memory.json` exemplars carry orderId, vendorId,
-storeName, ticket text and sent replies, and the file is fetched client-side = public.
-Confirm that is acceptable, or move seeding behind an authenticated API.
+Resolved 2026-12-19: exemplars anonymized — orderId, vendorId, storeName, agentName,
+timestamp and portalValidations dropped (matching only needs ticketSubject/ticketQuery/
+matchedCaseId/sentReply), emails and 6+ digit numbers scrubbed from remaining text.
+The file stays client-fetched by design, now without identifiers.
 1. De-duplicate UI blocks: find which copy of each duplicated ID is live, delete or rename the
    other, add a CI check that fails on duplicate IDs.
 2. XSS: add `escapeHtml()` and route every `innerHTML` that interpolates vendor/customer text
