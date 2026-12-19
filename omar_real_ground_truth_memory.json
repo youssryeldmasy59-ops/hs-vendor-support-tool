@@ -1,548 +1,94 @@
 {
   "exemplars": [
     {
-      "agentName": "عمر",
-      "confidence": 99,
-      "contactReason": "",
       "id": "exp_1795353385788",
       "matchedCaseId": 44,
       "matchedCaseTitle": "Change or upload logo | تغيير أو رفع الشعار",
-      "orderId": "",
-      "portalValidations": [],
-      "sentReply": "شريكنا سورايت العزيز\n\nشكراً لتواصلكم مع هنقرستيشن.\n\nنحيطكم علماً بأن تم اتمام طلبكم للاضافات بنجاح \n\nتشرفت بمساعدتك اليوم،\n\n و احب اوضحلك ان راح يظهر لك اشعار بعد اغلاق التذكرة لتقييمها من 1 الى 5 بحيث \n⭐⭐⭐⭐⭐راض جدا\n⭐⭐⭐⭐ راض\n⭐⭐⭐ محايد\n⭐⭐ غير راض\n⭐غير راض تماما \nشكرا لتواصلك معنا اتمنى لك الصحه والعافيه مع السلامه\nنتمنى لكم الصحة والعافية.\nمع الشكر،\nعمر\nهنقرستيشن\nتفاصيل التواصل:\nمشاكل الطلبات: 920033935",
-      "storeName": "سورايت",
-      "ticketQuery": "متجر سورايت\n\nمتجر سورايت\nYasser Nasser(yasser.almolfi@gmail.com)\n02:39 PM (0 h ago)\nTo: help@hungerstation.com\nOmar 5477405 (VS-TP)(help@hungerstation.com)\n02:54 PM (0 h ago)\nTo: yasser.almolfi@gmail.com\nSent\n\n شريكنا سورايت العزيز\n\nشكراً لتواصلكم مع هنقرستيشن.\n\nنحيطكم علماً بأن جاري العمل على طلبكم اخي \n\nتشرفت بمساعدتك اليوم،\n\n و احب اوضحلك ان راح يظهر لك اشعار بعد اغلاق التذكرة لتقييمها من 1 الى 5 بحيث \n⭐⭐⭐⭐⭐راض جدا\n⭐⭐⭐⭐ راض\n⭐⭐⭐ محايد\n⭐⭐ غير راض\n⭐غير راض تماما \nشكرا لتواصلك معنا اتمنى لك الصحه والعافيه مع السلامه\nنتمنى لكم الصحة والعافية.\nمع الشكر،\nعمر\nهنقرستيشن\nتفاصيل التواصل:\nمشاكل الطلبات: 920033935\n\nFrom\nhelp@hungerstation.com\nTo\nyasser.almolfi@gmail.com\nCc\nType to search, or CTRL + ; to browse template\nSuggest templates\nDiscard\nAttach\nPreview\nSend",
+      "contactReason": "",
       "ticketSubject": "متجر سورايت",
-      "timestamp": "2026-11-22T13:16:25.788Z",
-      "vendorId": ""
+      "ticketQuery": "متجر سورايت\n\nمتجر سورايت\nYasser Nasser([email])\n02:39 PM (0 h ago)\nTo: [email]\nOmar [number] (VS-TP)([email])\n02:54 PM (0 h ago)\nTo: [email]\nSent\n\n شريكنا سورايت العزيز\n\nشكراً لتواصلكم مع هنقرستيشن.\n\nنحيطكم علماً بأن جاري العمل على طلبكم اخي \n\nتشرفت بمساعدتك اليوم،\n\n و احب اوضحلك ان راح يظهر لك اشعار بعد اغلاق التذكرة لتقييمها من 1 الى 5 بحيث \n⭐⭐⭐⭐⭐راض جدا\n⭐⭐⭐⭐ راض\n⭐⭐⭐ محايد\n⭐⭐ غير راض\n⭐غير راض تماما \nشكرا لتواصلك معنا اتمنى لك الصحه والعافيه مع السلامه\nنتمنى لكم الصحة والعافية.\nمع الشكر،\nعمر\nهنقرستيشن\nتفاصيل التواصل:\nمشاكل الطلبات: [number]\n\nFrom\n[email]\nTo\n[email]\nCc\nType to search, or CTRL + ; to browse template\nSuggest templates\nDiscard\nAttach\nPreview\nSend",
+      "sentReply": "شريكنا سورايت العزيز\n\nشكراً لتواصلكم مع هنقرستيشن.\n\nنحيطكم علماً بأن تم اتمام طلبكم للاضافات بنجاح \n\nتشرفت بمساعدتك اليوم،\n\n و احب اوضحلك ان راح يظهر لك اشعار بعد اغلاق التذكرة لتقييمها من 1 الى 5 بحيث \n⭐⭐⭐⭐⭐راض جدا\n⭐⭐⭐⭐ راض\n⭐⭐⭐ محايد\n⭐⭐ غير راض\n⭐غير راض تماما \nشكرا لتواصلك معنا اتمنى لك الصحه والعافيه مع السلامه\nنتمنى لكم الصحة والعافية.\nمع الشكر،\nعمر\nهنقرستيشن\nتفاصيل التواصل:\nمشاكل الطلبات: [number]",
+      "confidence": 99
     },
     {
-      "agentName": "عمر",
-      "confidence": 95,
-      "contactReason": "",
       "id": "exp_1795352045320",
       "matchedCaseId": 58,
       "matchedCaseTitle": "Compensation | تعويض",
-      "orderId": "",
-      "portalValidations": [
-        {
-          "details": {
-            "path": "/operation/en/branches/193992"
-          },
-          "pageTitle": "Operation Portal",
-          "portal": "Operations Portal",
-          "query": "سورايت",
-          "tabId": 171920454,
-          "timestamp": 1795352025409,
-          "type": "COPIED_DATA",
-          "url": "https://hungerstation.com/operation/en/branches/193992"
-        },
-        {
-          "details": {
-            "path": "/operation/en/branches/193992"
-          },
-          "pageTitle": "Operation Portal",
-          "portal": "Operations Portal",
-          "query": "سورايت",
-          "tabId": 171920454,
-          "timestamp": 1795352002484,
-          "type": "COPIED_DATA",
-          "url": "https://hungerstation.com/operation/en/branches/193992"
-        },
-        {
-          "details": {
-            "buttonClass": "",
-            "path": "/operation/en/branches"
-          },
-          "pageTitle": "Operation Portal",
-          "portal": "Operations Portal",
-          "query": "193992",
-          "tabId": 171920426,
-          "timestamp": 1795351962280,
-          "type": "ACTION_BUTTON",
-          "url": "https://hungerstation.com/operation/en/branches?utf8=%E2%9C%93&by_id=&by_branch_ids=&by_reference_name=&by_reference_name_ar=%D8%B3%D9%88%D8%B1%D8%A7%D9%8A%D8%AA&by_reference_id=&by_restaurant=&by_local=&by_city=&by_country=&by_restaurant_kitchens%5B%5D=&by_restaurant_status=&by_enabled=&by_delivery_provider=&by_current_status=&by_default_status=&by_platform_status=&by_accept_credit_card=&by_accept_cash_on_delivery=&by_branch_type=&by_rule_type=&by_salesforce_grid=&by_created%5Bstart_date%5D=&by_created%5Bend_date%5D=&by_updated%5Bstart_date%5D=&by_updated%5Bend_date%5D=&commit=apply+filters"
-        },
-        {
-          "details": {
-            "inputName": "by_reference_name_ar",
-            "path": "/operation/en/branches"
-          },
-          "pageTitle": "Operation Portal",
-          "portal": "Operations Portal",
-          "query": "سورايت",
-          "tabId": 171920426,
-          "timestamp": 1795351960807,
-          "type": "SEARCH_QUERY",
-          "url": "https://hungerstation.com/operation/en/branches?utf8=%E2%9C%93&by_id=174536&by_branch_ids=&by_reference_name=&by_reference_name_ar=&by_reference_id=&by_restaurant=&by_local=&by_city=&by_country=&by_restaurant_kitchens%5B%5D=&by_restaurant_status=&by_enabled=&by_delivery_provider=&by_current_status=&by_default_status=&by_platform_status=&by_accept_credit_card=&by_accept_cash_on_delivery=&by_branch_type=&by_rule_type=&by_salesforce_grid=&by_created%5Bstart_date%5D=&by_created%5Bend_date%5D=&by_updated%5Bstart_date%5D=&by_updated%5Bend_date%5D=&commit=apply+filters"
-        },
-        {
-          "details": {
-            "buttonClass": "",
-            "path": "/operation/en/menus/216613/menugroups"
-          },
-          "pageTitle": "Operation Portal",
-          "portal": "Operations Portal",
-          "query": "AR",
-          "tabId": 171920447,
-          "timestamp": 1795351526283,
-          "type": "ACTION_BUTTON",
-          "url": "https://hungerstation.com/operation/en/menus/216613/menugroups?available=true"
-        }
-      ],
-      "sentReply": "شريكنا سورايت العزيز\n\nشكراً لتواصلكم مع هنقرستيشن.\n\nنحيطكم علماً بأن جاري العمل على طلبكم اخي \n\nتشرفت بمساعدتك اليوم،\n\n و احب اوضحلك ان راح يظهر لك اشعار بعد اغلاق التذكرة لتقييمها من 1 الى 5 بحيث \n⭐⭐⭐⭐⭐راض جدا\n⭐⭐⭐⭐ راض\n⭐⭐⭐ محايد\n⭐⭐ غير راض\n⭐غير راض تماما \nشكرا لتواصلك معنا اتمنى لك الصحه والعافيه مع السلامه\nنتمنى لكم الصحة والعافية.\nمع الشكر،\nعمر\nهنقرستيشن\nتفاصيل التواصل:\nمشاكل الطلبات: 920033935",
-      "storeName": "سورايت",
-      "ticketQuery": "متجر سورايت\n\nمتجر سورايت\nYasser Nasser(yasser.almolfi@gmail.com)\n02:39 PM (0 h ago)\nTo: help@hungerstation.com\nFrom\nhelp@hungerstation.com\nTo\nyasser.almolfi@gmail.com\nCc\nType to search, or CTRL + ; to browse template\nSuggest templates\nDiscard\nAttach\nPreview\nSend",
+      "contactReason": "",
       "ticketSubject": "متجر سورايت",
-      "timestamp": "2026-11-22T12:54:05.320Z",
-      "vendorId": ""
+      "ticketQuery": "متجر سورايت\n\nمتجر سورايت\nYasser Nasser([email])\n02:39 PM (0 h ago)\nTo: [email]\nFrom\n[email]\nTo\n[email]\nCc\nType to search, or CTRL + ; to browse template\nSuggest templates\nDiscard\nAttach\nPreview\nSend",
+      "sentReply": "شريكنا سورايت العزيز\n\nشكراً لتواصلكم مع هنقرستيشن.\n\nنحيطكم علماً بأن جاري العمل على طلبكم اخي \n\nتشرفت بمساعدتك اليوم،\n\n و احب اوضحلك ان راح يظهر لك اشعار بعد اغلاق التذكرة لتقييمها من 1 الى 5 بحيث \n⭐⭐⭐⭐⭐راض جدا\n⭐⭐⭐⭐ راض\n⭐⭐⭐ محايد\n⭐⭐ غير راض\n⭐غير راض تماما \nشكرا لتواصلك معنا اتمنى لك الصحه والعافيه مع السلامه\nنتمنى لكم الصحة والعافية.\nمع الشكر،\nعمر\nهنقرستيشن\nتفاصيل التواصل:\nمشاكل الطلبات: [number]",
+      "confidence": 95
     },
     {
-      "agentName": "عمر",
-      "confidence": 95,
-      "contactReason": "",
       "id": "exp_1795351920836",
       "matchedCaseId": 53,
       "matchedCaseTitle": "Invoice request by partner | طلب الفاتورة من قبل الشريك",
-      "orderId": "1000319137",
-      "portalValidations": [
-        {
-          "details": {
-            "buttonClass": "",
-            "path": "/operation/en/menus/216613/menugroups"
-          },
-          "pageTitle": "Operation Portal",
-          "portal": "Operations Portal",
-          "query": "AR",
-          "tabId": 171920447,
-          "timestamp": 1795351526283,
-          "type": "ACTION_BUTTON",
-          "url": "https://hungerstation.com/operation/en/menus/216613/menugroups?available=true"
-        },
-        {
-          "details": {
-            "buttonClass": "dropdown-toggle drop-down-menu ",
-            "path": "/operation/en/menus/216613/menugroups"
-          },
-          "pageTitle": "Operation Portal",
-          "portal": "Operations Portal",
-          "query": "EN",
-          "tabId": 171920447,
-          "timestamp": 1795351525087,
-          "type": "ACTION_BUTTON",
-          "url": "https://hungerstation.com/operation/en/menus/216613/menugroups?available=true"
-        },
-        {
-          "details": {
-            "buttonClass": "",
-            "path": "/operation/en/menus/216613"
-          },
-          "pageTitle": "Operation Portal",
-          "portal": "Operations Portal",
-          "query": "Show Available Menu Groups",
-          "tabId": 171920442,
-          "timestamp": 1795351518081,
-          "type": "ACTION_BUTTON",
-          "url": "https://hungerstation.com/operation/en/menus/216613"
-        },
-        {
-          "details": {
-            "buttonClass": "btn btn-info btn-xs",
-            "path": "/operation/en/restaurants/109758"
-          },
-          "pageTitle": "Operation Portal",
-          "portal": "Operations Portal",
-          "query": "EDIT",
-          "tabId": 171920442,
-          "timestamp": 1795351516132,
-          "type": "ACTION_BUTTON",
-          "url": "https://hungerstation.com/operation/en/restaurants/109758"
-        },
-        {
-          "details": {
-            "buttonClass": "tab-title",
-            "path": "/operation/en/restaurants/109758"
-          },
-          "pageTitle": "Operation Portal",
-          "portal": "Operations Portal",
-          "query": "Menus",
-          "tabId": 171920442,
-          "timestamp": 1795351512133,
-          "type": "ACTION_BUTTON",
-          "url": "https://hungerstation.com/operation/en/restaurants/109758"
-        }
-      ],
-      "sentReply": "شريكنا العزيز ،\nنشكرك على تواصلك مع فريق دعم الشركاء في هنقرستيشن.\n\nنرجو منكم التواصل مع الدعم الخاص بالمناديب عبر التطبيق في حال وجود أي استفسارات.\n\nوفي حال رغبتكم بالانضمام كمندوب معنا ، يُرجى تقديم الطلب من خلال الموقع التالي:\nhttps://rider.hungerstation.com/\n\nنتطلع لانضمامك لفريقنا ونتمنى لكم كل التوفيق!\n\nشكرًا لثقتك بنا، ونتمنى لك دوام الصحة والعافية.\n\nعمر\nهنقرستيشن",
-      "storeName": "",
-      "ticketQuery": "(no subject)\n\nHero\nCare\nDashboard\nCase Ticket\nSearch\nOnline\nEnglish\nO\nOmar 5477405 (VS-TP)\n1 min\nyusufyusuf88877@gmail.com\nVendor\n(no subject)\nعبدااغنى يوسف(yusufyusuf88877@gmail.com)\n12:39 PM (2 h ago)\nTo: help@hungerstation.com\n1 attachment\n1000319137.jpg\nAzza -TP-C.C 131 (CS-TP)(help@hungerstation.com)\n12:49 PM (2 h ago)\nTo: yusufyusuf88877@gmail.com\nSent\n\nعليكم السلام  ورحمة الله وبركاته\nشريكنا العزيز ،\nنشكرك على تواصلك مع فريق دعم الشركاء في هنقرستيشن.\n\nنرجو منكم التواصل مع الدعم الخاص بالمناديب عبر التطبيق في حال وجود أي استفسارات.\n\nوفي حال رغبتكم بالانضمام كمندوب معنا ، يُرجى تقديم الطلب من خلال الموقع التالي:\nhttps://rider.hungerstation.com/\n\nنتطلع لانضمامك لفريقنا ونتمنى لكم كل التوفيق!\n\nشكرًا لثقتك بنا، ونتمنى لك دوام الصحة والعافية.\n\nعزه\nهنقرستيشن\n\nعبدااغنى يوسف(yusufyusuf88877@gmail.com)\n02:39 PM (0 h ago)\nTo: help@hungerstation.com\n3 attachments\n1000318950.jpg\n1000319479.jpg\n1000319137.jpg\nFrom\nhelp@hungerstation.com\nTo\nyusufyusuf88877@gmail.com\nCc\nType to search, or CTRL + ; to browse template\nSuggest templates\nDiscard\nAttach\nPreview\nSend",
+      "contactReason": "",
       "ticketSubject": "(no subject)",
-      "timestamp": "2026-11-22T12:52:00.836Z",
-      "vendorId": ""
+      "ticketQuery": "(no subject)\n\nHero\nCare\nDashboard\nCase Ticket\nSearch\nOnline\nEnglish\nO\nOmar [number] (VS-TP)\n1 min\n[email]\nVendor\n(no subject)\nعبدااغنى يوسف([email])\n12:39 PM (2 h ago)\nTo: [email]\n1 attachment\n[number].jpg\nAzza -TP-C.C 131 (CS-TP)([email])\n12:49 PM (2 h ago)\nTo: [email]\nSent\n\nعليكم السلام  ورحمة الله وبركاته\nشريكنا العزيز ،\nنشكرك على تواصلك مع فريق دعم الشركاء في هنقرستيشن.\n\nنرجو منكم التواصل مع الدعم الخاص بالمناديب عبر التطبيق في حال وجود أي استفسارات.\n\nوفي حال رغبتكم بالانضمام كمندوب معنا ، يُرجى تقديم الطلب من خلال الموقع التالي:\nhttps://rider.hungerstation.com/\n\nنتطلع لانضمامك لفريقنا ونتمنى لكم كل التوفيق!\n\nشكرًا لثقتك بنا، ونتمنى لك دوام الصحة والعافية.\n\nعزه\nهنقرستيشن\n\nعبدااغنى يوسف([email])\n02:39 PM (0 h ago)\nTo: [email]\n3 attachments\n[number].jpg\n[number].jpg\n[number].jpg\nFrom\n[email]\nTo\n[email]\nCc\nType to search, or CTRL + ; to browse template\nSuggest templates\nDiscard\nAttach\nPreview\nSend",
+      "sentReply": "شريكنا العزيز ،\nنشكرك على تواصلك مع فريق دعم الشركاء في هنقرستيشن.\n\nنرجو منكم التواصل مع الدعم الخاص بالمناديب عبر التطبيق في حال وجود أي استفسارات.\n\nوفي حال رغبتكم بالانضمام كمندوب معنا ، يُرجى تقديم الطلب من خلال الموقع التالي:\nhttps://rider.hungerstation.com/\n\nنتطلع لانضمامك لفريقنا ونتمنى لكم كل التوفيق!\n\nشكرًا لثقتك بنا، ونتمنى لك دوام الصحة والعافية.\n\nعمر\nهنقرستيشن",
+      "confidence": 95
     },
     {
-      "agentName": "عمر",
-      "confidence": 99,
-      "contactReason": "",
       "id": "exp_1795351818769",
       "matchedCaseId": 44,
       "matchedCaseTitle": "Change or upload logo | تغيير أو رفع الشعار",
-      "orderId": "",
-      "portalValidations": [
-        {
-          "details": {
-            "buttonClass": "",
-            "path": "/operation/en/menus/216613/menugroups"
-          },
-          "pageTitle": "Operation Portal",
-          "portal": "Operations Portal",
-          "query": "AR",
-          "tabId": 171920447,
-          "timestamp": 1795351526283,
-          "type": "ACTION_BUTTON",
-          "url": "https://hungerstation.com/operation/en/menus/216613/menugroups?available=true"
-        },
-        {
-          "details": {
-            "buttonClass": "dropdown-toggle drop-down-menu ",
-            "path": "/operation/en/menus/216613/menugroups"
-          },
-          "pageTitle": "Operation Portal",
-          "portal": "Operations Portal",
-          "query": "EN",
-          "tabId": 171920447,
-          "timestamp": 1795351525087,
-          "type": "ACTION_BUTTON",
-          "url": "https://hungerstation.com/operation/en/menus/216613/menugroups?available=true"
-        },
-        {
-          "details": {
-            "buttonClass": "",
-            "path": "/operation/en/menus/216613"
-          },
-          "pageTitle": "Operation Portal",
-          "portal": "Operations Portal",
-          "query": "Show Available Menu Groups",
-          "tabId": 171920442,
-          "timestamp": 1795351518081,
-          "type": "ACTION_BUTTON",
-          "url": "https://hungerstation.com/operation/en/menus/216613"
-        },
-        {
-          "details": {
-            "buttonClass": "btn btn-info btn-xs",
-            "path": "/operation/en/restaurants/109758"
-          },
-          "pageTitle": "Operation Portal",
-          "portal": "Operations Portal",
-          "query": "EDIT",
-          "tabId": 171920442,
-          "timestamp": 1795351516132,
-          "type": "ACTION_BUTTON",
-          "url": "https://hungerstation.com/operation/en/restaurants/109758"
-        },
-        {
-          "details": {
-            "buttonClass": "tab-title",
-            "path": "/operation/en/restaurants/109758"
-          },
-          "pageTitle": "Operation Portal",
-          "portal": "Operations Portal",
-          "query": "Menus",
-          "tabId": 171920442,
-          "timestamp": 1795351512133,
-          "type": "ACTION_BUTTON",
-          "url": "https://hungerstation.com/operation/en/restaurants/109758"
-        }
-      ],
-      "sentReply": "وعليكم السلام شريكنا العزيز\n\nشكراً لتواصلكم مع هنقرستيشن.\n\nنعتذر منكم, حيث لم نتمكن من إتمام طلبكم لذا نرجو منكم تزويدنا بالمعلومات الآتية لخدمتكم بشكل أفضل: أسم الشركة: (كما هو في العقد) أسم المطعم: (كما هو في التطبيق) أسم الفرع: رقم طلب الرجاء إرسال المعلومات المطلوبة بأقرب وقت ممكن ليتسنى لنا إتمام طلبكم\n\nنحيطكم علماً بأنه سوف يصلكم إستبيان تلقائي لهذه التذكرة.\n\nخمس نجوم تعني أنك راضٍ\nنجمة واحدة تعني أنك غير راضٍ\n\nشكراً\nعمر\nهنقرستيشن\nقنوات التواصل:\nشكاوي تتعلق بالطلبات : 920033935",
-      "storeName": "",
-      "ticketQuery": "تحديث اسم وشعار العلامة التجارية\n\nHero\nCare\nDashboard\nCase Ticket\nSearch\nOnline\nEnglish\nO\nOmar 5477405 (VS-TP)\n3 min\nkhalid.alotaibi@addresscafe.sa\nVendor\nتحديث اسم وشعار العلامة التجارية\nKhalid Alotaibi(khalid.alotaibi@addresscafe.sa)\n01:38 PM (1 h ago)\nTo: help@hungerstation.com\nCc: bdour.alaraj@addresscafe.sa, ayman.altuwayjiri@addresscafe.sa, nada.alsuwaidan@addresscafe.sa, faisal.alghamdi@addresscafe.sa, avinash@addresscafe.sa, aggregator.support@addresscafe.sa\n1 attachment\nicon enwan.jpg\nAbanoub -TP-PC 50 (VS-TP)(help@hungerstation.com)\n02:01 PM (0 h ago)\nTo: khalid.alotaibi@addresscafe.sa\nSent\nCc: bdour.alaraj@addresscafe.sa, ayman.altuwayjiri@addresscafe.sa, nada.alsuwaidan@addresscafe.sa, faisal.alghamdi@addresscafe.sa, avinash@addresscafe.sa, aggregator.support@addresscafe.sa\n\n\"وعليكم السلام ورحمة الله وبركاته \nشريكنا  العزيز \n\nنشكرك على تواصلك مع فريق دعم الشركاء في هنقرستيشن.\n\nنسعد دائمًا بتواصلكم معنا، وحياكم الله  ويسعدنا خدمتكم ومساعدتكم في أي وقت\n\nلقد تم إنجاز طلبكم لعمل إعادة تعيين لكلمة المرور لبوابة الشركاء بنجاح.\n\nسوف تستلمون بريداً إلكترونياً على البريد المسجل لدينا ( ) لإبلاغكم بأنه تم إعادة تعيين لكلمة المرور.\nفي حال عدم استلام البريد الإلكتروني في البريد الوارد الرجاء التأكد وفحص المجلدات البريدية الأخرى.\nوبمجرد استلام بريد التفعيل، الرجاء الضغط على الرابط المدرج ضمن البريد الالكتروني لانشاء كلمة السر الخاصة بكم للدخول على بوابة الشركاء.\n\nرابط الدخول : https://hungerstation.portal.restaurant/\n\nاسم المستخدم: ( )\n\n\nنعتذر عن أي إزعاج قد تسبب لكم، ونقدّر تفهمكم وتعاونكم معنا\nتشرفت بمساعدتك اليوم، و احب اوضحلك ان راح يظهر لك اشعار بعد اغلاق التذكرة لتقييمها من 1 الى 5 بحيث \n⭐⭐⭐⭐⭐راض جدا\n⭐⭐⭐⭐ راض\n⭐⭐⭐ محايد\n⭐⭐ غير راض\n⭐غير راض تماما \nشكرا لتواصلك معنا اتمنى لك الصحه والعافيه مع السلامه\nشكراً\nابانوب انطوان\nهنقرستيشن\nقنوات التواصل:\nشكاوي تتعلق بالطلبات : 920033935\"\n\nKhalid Alotaibi(khalid.alotaibi@addresscafe.sa)\n02:36 PM (0 h ago)\nTo: help@hungerstation.com\nCc: abdulelah.alzahrani@hungerstation.com, bdour.alaraj@addresscafe.sa, ayman.altuwayjiri@addresscafe.sa, nada.alsuwaidan@addresscafe.sa, faisal.alghamdi@addresscafe.sa, avinash@addresscafe.sa, aggregator.support@addresscafe.sa\nFrom\nhelp@hungerstation.com\nTo\nkhalid.alotaibi@addresscafe.sa\nCc\nType to search, or CTRL + ; to browse template\nSuggest templates\nDiscard\nAttach\nPreview\nSend",
+      "contactReason": "",
       "ticketSubject": "تحديث اسم وشعار العلامة التجارية",
-      "timestamp": "2026-11-22T12:50:18.769Z",
-      "vendorId": ""
+      "ticketQuery": "تحديث اسم وشعار العلامة التجارية\n\nHero\nCare\nDashboard\nCase Ticket\nSearch\nOnline\nEnglish\nO\nOmar [number] (VS-TP)\n3 min\n[email]\nVendor\nتحديث اسم وشعار العلامة التجارية\nKhalid Alotaibi([email])\n01:38 PM (1 h ago)\nTo: [email]\nCc: [email], [email], [email], [email], [email], [email]\n1 attachment\nicon enwan.jpg\nAbanoub -TP-PC 50 (VS-TP)([email])\n02:01 PM (0 h ago)\nTo: [email]\nSent\nCc: [email], [email], [email], [email], [email], [email]\n\n\"وعليكم السلام ورحمة الله وبركاته \nشريكنا  العزيز \n\nنشكرك على تواصلك مع فريق دعم الشركاء في هنقرستيشن.\n\nنسعد دائمًا بتواصلكم معنا، وحياكم الله  ويسعدنا خدمتكم ومساعدتكم في أي وقت\n\nلقد تم إنجاز طلبكم لعمل إعادة تعيين لكلمة المرور لبوابة الشركاء بنجاح.\n\nسوف تستلمون بريداً إلكترونياً على البريد المسجل لدينا ( ) لإبلاغكم بأنه تم إعادة تعيين لكلمة المرور.\nفي حال عدم استلام البريد الإلكتروني في البريد الوارد الرجاء التأكد وفحص المجلدات البريدية الأخرى.\nوبمجرد استلام بريد التفعيل، الرجاء الضغط على الرابط المدرج ضمن البريد الالكتروني لانشاء كلمة السر الخاصة بكم للدخول على بوابة الشركاء.\n\nرابط الدخول : https://hungerstation.portal.restaurant/\n\nاسم المستخدم: ( )\n\n\nنعتذر عن أي إزعاج قد تسبب لكم، ونقدّر تفهمكم وتعاونكم معنا\nتشرفت بمساعدتك اليوم، و احب اوضحلك ان راح يظهر لك اشعار بعد اغلاق التذكرة لتقييمها من 1 الى 5 بحيث \n⭐⭐⭐⭐⭐راض جدا\n⭐⭐⭐⭐ راض\n⭐⭐⭐ محايد\n⭐⭐ غير راض\n⭐غير راض تماما \nشكرا لتواصلك معنا اتمنى لك الصحه والعافيه مع السلامه\nشكراً\nابانوب انطوان\nهنقرستيشن\nقنوات التواصل:\nشكاوي تتعلق بالطلبات : [number]\"\n\nKhalid Alotaibi([email])\n02:36 PM (0 h ago)\nTo: [email]\nCc: [email], [email], [email], [email], [email], [email], [email]\nFrom\n[email]\nTo\n[email]\nCc\nType to search, or CTRL + ; to browse template\nSuggest templates\nDiscard\nAttach\nPreview\nSend",
+      "sentReply": "وعليكم السلام شريكنا العزيز\n\nشكراً لتواصلكم مع هنقرستيشن.\n\nنعتذر منكم, حيث لم نتمكن من إتمام طلبكم لذا نرجو منكم تزويدنا بالمعلومات الآتية لخدمتكم بشكل أفضل: أسم الشركة: (كما هو في العقد) أسم المطعم: (كما هو في التطبيق) أسم الفرع: رقم طلب الرجاء إرسال المعلومات المطلوبة بأقرب وقت ممكن ليتسنى لنا إتمام طلبكم\n\nنحيطكم علماً بأنه سوف يصلكم إستبيان تلقائي لهذه التذكرة.\n\nخمس نجوم تعني أنك راضٍ\nنجمة واحدة تعني أنك غير راضٍ\n\nشكراً\nعمر\nهنقرستيشن\nقنوات التواصل:\nشكاوي تتعلق بالطلبات : [number]",
+      "confidence": 99
     },
     {
-      "agentName": "عمر",
-      "confidence": 99,
-      "contactReason": "",
       "id": "exp_1795351622455",
       "matchedCaseId": 44,
       "matchedCaseTitle": "Change or upload logo | تغيير أو رفع الشعار",
-      "orderId": "",
-      "portalValidations": [
-        {
-          "details": {
-            "buttonClass": "",
-            "path": "/operation/en/menus/216613/menugroups"
-          },
-          "pageTitle": "Operation Portal",
-          "portal": "Operations Portal",
-          "query": "AR",
-          "tabId": 171920447,
-          "timestamp": 1795351526283,
-          "type": "ACTION_BUTTON",
-          "url": "https://hungerstation.com/operation/en/menus/216613/menugroups?available=true"
-        },
-        {
-          "details": {
-            "buttonClass": "dropdown-toggle drop-down-menu ",
-            "path": "/operation/en/menus/216613/menugroups"
-          },
-          "pageTitle": "Operation Portal",
-          "portal": "Operations Portal",
-          "query": "EN",
-          "tabId": 171920447,
-          "timestamp": 1795351525087,
-          "type": "ACTION_BUTTON",
-          "url": "https://hungerstation.com/operation/en/menus/216613/menugroups?available=true"
-        },
-        {
-          "details": {
-            "buttonClass": "",
-            "path": "/operation/en/menus/216613"
-          },
-          "pageTitle": "Operation Portal",
-          "portal": "Operations Portal",
-          "query": "Show Available Menu Groups",
-          "tabId": 171920442,
-          "timestamp": 1795351518081,
-          "type": "ACTION_BUTTON",
-          "url": "https://hungerstation.com/operation/en/menus/216613"
-        },
-        {
-          "details": {
-            "buttonClass": "btn btn-info btn-xs",
-            "path": "/operation/en/restaurants/109758"
-          },
-          "pageTitle": "Operation Portal",
-          "portal": "Operations Portal",
-          "query": "EDIT",
-          "tabId": 171920442,
-          "timestamp": 1795351516132,
-          "type": "ACTION_BUTTON",
-          "url": "https://hungerstation.com/operation/en/restaurants/109758"
-        },
-        {
-          "details": {
-            "buttonClass": "tab-title",
-            "path": "/operation/en/restaurants/109758"
-          },
-          "pageTitle": "Operation Portal",
-          "portal": "Operations Portal",
-          "query": "Menus",
-          "tabId": 171920442,
-          "timestamp": 1795351512133,
-          "type": "ACTION_BUTTON",
-          "url": "https://hungerstation.com/operation/en/restaurants/109758"
-        }
-      ],
-      "sentReply": "شريكنا شاورما حدوته العزيز\n\nشكراً لتواصلكم مع هنقرستيشن.\n\nنحيطكم علماً بأن  تم اتمام ترتيب التصنيفات لكم \n\nتشرفت بمساعدتك اليوم،\n\n و احب اوضحلك ان راح يظهر لك اشعار بعد اغلاق التذكرة لتقييمها من 1 الى 5 بحيث \n⭐⭐⭐⭐⭐راض جدا\n⭐⭐⭐⭐ راض\n⭐⭐⭐ محايد\n⭐⭐ غير راض\n⭐غير راض تماما \nشكرا لتواصلك معنا اتمنى لك الصحه والعافيه مع السلامه\nنتمنى لكم الصحة والعافية.\nمع الشكر،\nعمر\nهنقرستيشن\nتفاصيل التواصل:\nمشاكل الطلبات: 920033935",
-      "storeName": "",
-      "ticketQuery": "Sawarma Hadootah - As Safa (197752) تغيير ترتيب القائمه\n\nSawarma Hadootah - As Safa (197752) تغيير ترتيب القائمه\nmohamed(exfoodshawermahadoota@gmail.com)\n02:27 PM (0 h ago)\nTo: help@hungerstation.com\nOmar 5477405 (VS-TP)(help@hungerstation.com)\n02:37 PM (0 h ago)\nTo: exfoodshawermahadoota@gmail.com\nSent\n\n شريكنا شاورما حدوته العزيز\n\nشكراً لتواصلكم مع هنقرستيشن.\n\nنحيطكم علماً بأن جاري العمل على طلبكم اخي \n\nتشرفت بمساعدتك اليوم،\n\n و احب اوضحلك ان راح يظهر لك اشعار بعد اغلاق التذكرة لتقييمها من 1 الى 5 بحيث \n⭐⭐⭐⭐⭐راض جدا\n⭐⭐⭐⭐ راض\n⭐⭐⭐ محايد\n⭐⭐ غير راض\n⭐غير راض تماما \nشكرا لتواصلك معنا اتمنى لك الصحه والعافيه مع السلامه\nنتمنى لكم الصحة والعافية.\nمع الشكر،\nعمر\nهنقرستيشن\nتفاصيل التواصل:\nمشاكل الطلبات: 920033935\n\nFrom\nhelp@hungerstation.com\nTo\nexfoodshawermahadoota@gmail.com\nCc\nType to search, or CTRL + ; to browse template\nSuggest templates\nDiscard\nAttach\nPreview\nSend",
-      "ticketSubject": "Sawarma Hadootah - As Safa (197752) تغيير ترتيب القائمه",
-      "timestamp": "2026-11-22T12:47:02.455Z",
-      "vendorId": "197752"
+      "contactReason": "",
+      "ticketSubject": "Sawarma Hadootah - As Safa ([number]) تغيير ترتيب القائمه",
+      "ticketQuery": "Sawarma Hadootah - As Safa ([number]) تغيير ترتيب القائمه\n\nSawarma Hadootah - As Safa ([number]) تغيير ترتيب القائمه\nmohamed([email])\n02:27 PM (0 h ago)\nTo: [email]\nOmar [number] (VS-TP)([email])\n02:37 PM (0 h ago)\nTo: [email]\nSent\n\n شريكنا شاورما حدوته العزيز\n\nشكراً لتواصلكم مع هنقرستيشن.\n\nنحيطكم علماً بأن جاري العمل على طلبكم اخي \n\nتشرفت بمساعدتك اليوم،\n\n و احب اوضحلك ان راح يظهر لك اشعار بعد اغلاق التذكرة لتقييمها من 1 الى 5 بحيث \n⭐⭐⭐⭐⭐راض جدا\n⭐⭐⭐⭐ راض\n⭐⭐⭐ محايد\n⭐⭐ غير راض\n⭐غير راض تماما \nشكرا لتواصلك معنا اتمنى لك الصحه والعافيه مع السلامه\nنتمنى لكم الصحة والعافية.\nمع الشكر،\nعمر\nهنقرستيشن\nتفاصيل التواصل:\nمشاكل الطلبات: [number]\n\nFrom\n[email]\nTo\n[email]\nCc\nType to search, or CTRL + ; to browse template\nSuggest templates\nDiscard\nAttach\nPreview\nSend",
+      "sentReply": "شريكنا شاورما حدوته العزيز\n\nشكراً لتواصلكم مع هنقرستيشن.\n\nنحيطكم علماً بأن  تم اتمام ترتيب التصنيفات لكم \n\nتشرفت بمساعدتك اليوم،\n\n و احب اوضحلك ان راح يظهر لك اشعار بعد اغلاق التذكرة لتقييمها من 1 الى 5 بحيث \n⭐⭐⭐⭐⭐راض جدا\n⭐⭐⭐⭐ راض\n⭐⭐⭐ محايد\n⭐⭐ غير راض\n⭐غير راض تماما \nشكرا لتواصلك معنا اتمنى لك الصحه والعافيه مع السلامه\nنتمنى لكم الصحة والعافية.\nمع الشكر،\nعمر\nهنقرستيشن\nتفاصيل التواصل:\nمشاكل الطلبات: [number]",
+      "confidence": 99
     },
     {
-      "agentName": "عمر",
-      "confidence": 95,
-      "contactReason": "",
       "id": "exp_1795351049418",
       "matchedCaseId": 43,
       "matchedCaseTitle": "Change/upload listing image |  تغيير/ رفع صور القائمة",
-      "orderId": "",
-      "portalValidations": [
-        {
-          "details": {
-            "path": "/operation/en/branches/197752"
-          },
-          "pageTitle": "Operation Portal",
-          "portal": "Operations Portal",
-          "query": "شاورما حدوته",
-          "tabId": 171920442,
-          "timestamp": 1795351026890,
-          "type": "COPIED_DATA",
-          "url": "https://hungerstation.com/operation/en/branches/197752"
-        },
-        {
-          "details": {
-            "path": "/operation/en/branches/89857"
-          },
-          "pageTitle": "Operation Portal",
-          "portal": "Operations Portal",
-          "query": "Lotta Ghirnatah",
-          "tabId": 171920442,
-          "timestamp": 1795350882737,
-          "type": "COPIED_DATA",
-          "url": "https://hungerstation.com/operation/en/branches/89857"
-        },
-        {
-          "details": {
-            "path": "/operation/en/branches/89857"
-          },
-          "pageTitle": "Operation Portal",
-          "portal": "Operations Portal",
-          "query": "4CLY1I",
-          "tabId": 171920442,
-          "timestamp": 1795350876900,
-          "type": "COPIED_DATA",
-          "url": "https://hungerstation.com/operation/en/branches/89857"
-        },
-        {
-          "details": {
-            "path": "/operation/en/branches/89857"
-          },
-          "pageTitle": "Operation Portal",
-          "portal": "Operations Portal",
-          "query": "لوتا",
-          "tabId": 171920442,
-          "timestamp": 1795350722402,
-          "type": "COPIED_DATA",
-          "url": "https://hungerstation.com/operation/en/branches/89857"
-        },
-        {
-          "details": {
-            "buttonClass": "",
-            "path": "/operation/en/branches/89857"
-          },
-          "pageTitle": "Operation Portal",
-          "portal": "Operations Portal",
-          "query": "Branch Status Logs",
-          "tabId": 171920442,
-          "timestamp": 1795350429883,
-          "type": "ACTION_BUTTON",
-          "url": "https://hungerstation.com/operation/en/branches/89857"
-        }
-      ],
-      "sentReply": "شريكنا شاورما حدوته العزيز\n\nشكراً لتواصلكم مع هنقرستيشن.\n\nنحيطكم علماً بأن جاري العمل على طلبكم اخي \n\nتشرفت بمساعدتك اليوم،\n\n و احب اوضحلك ان راح يظهر لك اشعار بعد اغلاق التذكرة لتقييمها من 1 الى 5 بحيث \n⭐⭐⭐⭐⭐راض جدا\n⭐⭐⭐⭐ راض\n⭐⭐⭐ محايد\n⭐⭐ غير راض\n⭐غير راض تماما \nشكرا لتواصلك معنا اتمنى لك الصحه والعافيه مع السلامه\nنتمنى لكم الصحة والعافية.\nمع الشكر،\nعمر\nهنقرستيشن\nتفاصيل التواصل:\nمشاكل الطلبات: 920033935",
-      "storeName": "",
-      "ticketQuery": "Sawarma Hadootah - As Safa (197752) تغيير ترتيب القائمه\n\nSawarma Hadootah - As Safa (197752) تغيير ترتيب القائمه\nmohamed(exfoodshawermahadoota@gmail.com)\n02:27 PM (0 h ago)\nTo: help@hungerstation.com\nFrom\nhelp@hungerstation.com\nTo\nexfoodshawermahadoota@gmail.com\nCc\nType to search, or CTRL + ; to browse template\nSuggest templates\nDiscard\nAttach\nPreview\nSend",
-      "ticketSubject": "Sawarma Hadootah - As Safa (197752) تغيير ترتيب القائمه",
-      "timestamp": "2026-11-22T12:37:29.418Z",
-      "vendorId": "197752"
+      "contactReason": "",
+      "ticketSubject": "Sawarma Hadootah - As Safa ([number]) تغيير ترتيب القائمه",
+      "ticketQuery": "Sawarma Hadootah - As Safa ([number]) تغيير ترتيب القائمه\n\nSawarma Hadootah - As Safa ([number]) تغيير ترتيب القائمه\nmohamed([email])\n02:27 PM (0 h ago)\nTo: [email]\nFrom\n[email]\nTo\n[email]\nCc\nType to search, or CTRL + ; to browse template\nSuggest templates\nDiscard\nAttach\nPreview\nSend",
+      "sentReply": "شريكنا شاورما حدوته العزيز\n\nشكراً لتواصلكم مع هنقرستيشن.\n\nنحيطكم علماً بأن جاري العمل على طلبكم اخي \n\nتشرفت بمساعدتك اليوم،\n\n و احب اوضحلك ان راح يظهر لك اشعار بعد اغلاق التذكرة لتقييمها من 1 الى 5 بحيث \n⭐⭐⭐⭐⭐راض جدا\n⭐⭐⭐⭐ راض\n⭐⭐⭐ محايد\n⭐⭐ غير راض\n⭐غير راض تماما \nشكرا لتواصلك معنا اتمنى لك الصحه والعافيه مع السلامه\nنتمنى لكم الصحة والعافية.\nمع الشكر،\nعمر\nهنقرستيشن\nتفاصيل التواصل:\nمشاكل الطلبات: [number]",
+      "confidence": 95
     },
     {
-      "agentName": "عمر",
-      "confidence": 99,
-      "contactReason": "",
       "id": "exp_1795350783820",
       "matchedCaseId": 97,
       "matchedCaseTitle": "Temporary store closure | إغلاق المتجر مؤقتًا",
-      "orderId": "",
-      "portalValidations": [
-        {
-          "details": {
-            "path": "/operation/en/branches/89857"
-          },
-          "pageTitle": "Operation Portal",
-          "portal": "Operations Portal",
-          "query": "لوتا",
-          "tabId": 171920442,
-          "timestamp": 1795350722402,
-          "type": "COPIED_DATA",
-          "url": "https://hungerstation.com/operation/en/branches/89857"
-        },
-        {
-          "details": {
-            "buttonClass": "",
-            "path": "/operation/en/branches/89857"
-          },
-          "pageTitle": "Operation Portal",
-          "portal": "Operations Portal",
-          "query": "Branch Status Logs",
-          "tabId": 171920442,
-          "timestamp": 1795350429883,
-          "type": "ACTION_BUTTON",
-          "url": "https://hungerstation.com/operation/en/branches/89857"
-        },
-        {
-          "details": {
-            "buttonClass": "",
-            "path": "/operation/en/branches/89857"
-          },
-          "pageTitle": "Operation Portal",
-          "portal": "Operations Portal",
-          "query": "Branch Status Logs",
-          "tabId": 171920442,
-          "timestamp": 1795350426620,
-          "type": "ACTION_BUTTON",
-          "url": "https://hungerstation.com/operation/en/branches/89857"
-        },
-        {
-          "details": {
-            "path": "/operation/en/branches/188254"
-          },
-          "pageTitle": "Operation Portal",
-          "portal": "Operations Portal",
-          "query": "جمرا برجر",
-          "tabId": 171920442,
-          "timestamp": 1795349943857,
-          "type": "COPIED_DATA",
-          "url": "https://hungerstation.com/operation/en/branches/188254"
-        }
-      ],
-      "sentReply": "شريكنا لوتا  العزيز\n\nشكراً لتواصلكم مع هنقرستيشن.\n\nلقد تم تحويل طلبكم إلى فريق الدعم وسيتم التواصل معكم خلال يومين عمل في حال وجود أي استفسارات.\n\nتشرفت بمساعدتك اليوم،\n\n و احب اوضحلك ان راح يظهر لك اشعار بعد اغلاق التذكرة لتقييمها من 1 الى 5 بحيث \n⭐⭐⭐⭐⭐راض جدا\n⭐⭐⭐⭐ راض\n⭐⭐⭐ محايد\n⭐⭐ غير راض\n⭐غير راض تماما \nشكرا لتواصلك معنا اتمنى لك الصحه والعافيه مع السلامه\nنتمنى لكم الصحة والعافية.\nمع الشكر،\nعمر\nهنقرستيشن\nتفاصيل التواصل:\nمشاكل الطلبات: 920033935",
-      "ticketQuery": "GENERIC_SYSTEM\n02:15 pm (0 hrs ago)\n\nEscalate from HeroCare\n\nHeroCare TicketID: 09b9c77c-b436-4c43-81f4-bc3d083281ac\n\nAdditional Info: Reactivate restaurant after temporary closure\nEnabled To Disabled For The Reason:\n Quality/Performance issue\n\nType to search, or CTRL + ; to browse template\nSuggest templates\nAttach\nPreview\nSend",
+      "contactReason": "",
       "ticketSubject": "GENERIC_SYSTEM",
-      "timestamp": "2026-11-22T12:33:03.820Z",
-      "vendorId": ""
+      "ticketQuery": "GENERIC_SYSTEM\n02:15 pm (0 hrs ago)\n\nEscalate from HeroCare\n\nHeroCare TicketID: 09b9c77c-b436-4c43-81f4-bc3d083281ac\n\nAdditional Info: Reactivate restaurant after temporary closure\nEnabled To Disabled For The Reason:\n Quality/Performance issue\n\nType to search, or CTRL + ; to browse template\nSuggest templates\nAttach\nPreview\nSend",
+      "sentReply": "شريكنا لوتا  العزيز\n\nشكراً لتواصلكم مع هنقرستيشن.\n\nلقد تم تحويل طلبكم إلى فريق الدعم وسيتم التواصل معكم خلال يومين عمل في حال وجود أي استفسارات.\n\nتشرفت بمساعدتك اليوم،\n\n و احب اوضحلك ان راح يظهر لك اشعار بعد اغلاق التذكرة لتقييمها من 1 الى 5 بحيث \n⭐⭐⭐⭐⭐راض جدا\n⭐⭐⭐⭐ راض\n⭐⭐⭐ محايد\n⭐⭐ غير راض\n⭐غير راض تماما \nشكرا لتواصلك معنا اتمنى لك الصحه والعافيه مع السلامه\nنتمنى لكم الصحة والعافية.\nمع الشكر،\nعمر\nهنقرستيشن\nتفاصيل التواصل:\nمشاكل الطلبات: [number]",
+      "confidence": 99
     },
     {
-      "agentName": "عمر",
-      "confidence": 95,
-      "contactReason": "",
       "id": "exp_1795345994314",
       "matchedCaseId": 56,
       "matchedCaseTitle": "Vendor dues to delivery hero | مستحقات الشركاء لدى هنقرستيشن",
-      "orderId": "",
-      "portalValidations": [
-        {
-          "details": {
-            "path": "/operation/en/branches/155759"
-          },
-          "pageTitle": "Operation Portal",
-          "portal": "Operations Portal",
-          "query": "صبيا للأسماك",
-          "tabId": 171920411,
-          "timestamp": 1795345984331,
-          "type": "COPIED_DATA",
-          "url": "https://hungerstation.com/operation/en/branches/155759"
-        }
-      ],
-      "sentReply": "شريكنا العزيز صبيا للأسماك\n\nشكراً لتواصلكم مع فريق دعم شركاء هنقرستيشن بخصوص استفساركم حول الفواتير والتحويلات المالية.\nنود إفادتكم بأن مواعيد التحويلات المالية تتم وفقًا للجدول التالي:\n\n\nالدفعة الأولى : تشمل المبيعات من 1 إلى 15 من الشهر، على أن يتم تحويل المستحقات خلال الاسبوع الرابع من نفس الشهر، باستثناء يومي الجمعة والسبت.\nالدفعة الثانية : تشمل المبيعات من 16 إلى نهاية الشهر، على أن يتم تحويل المستحقات خلال الاسبوع الثاني من الشهر التالي، باستثناء يومي الجمعة والسبت.\n\n\nنود إفادتكم بأنه سيتم إرسال استبيان تلقائي خاص بهذه التذكرة.\nتشير نجمة واحدة إلى أن مستوى الخدمة لم يكن مرضياً، بينما تشير خمس نجوم إلى أن مستوى الخدمة كان مرضياً جداً. ويساعدنا تقييمكم في تحسين جودة خدماتنا.\nشكراً لتواصلكم معنا، ونتمنى لكم الصحة والعافية.\n\nمع الشكر،\nعمر\nهنقرستيشن\nتفاصيل التواصل: 920033935",
-      "storeName": "",
-      "ticketQuery": "Hero\nCare\nDashboard\nCase Ticket\nSearch\nOnline\nEnglish\nO\nOmar 5477405 (VS-TP)\n25 min\nZeina Al Shamrani\nVendor\nZeina Al Shamrani\n12:39 pm (0 hrs ago)\n\nNone\nVendor request: الرجاء التواصل 0546695085\nFile url: None\nSubject: الفاتورة غير ظاهرة في البوابة\nVendor grids:\n- HPD1ZO\n- 47EU0I\nVendors: Sabya Fish - As Sanabel : 155759, Abu Arish for Fish - As Sanabel : 198471\n\nOmar 5477405 (VS-TP)\n12:49 pm (0 hrs ago)\n\nشريكنا العزيز صبيا للأسماك\n\nشكراً لتواصلكم مع فريق دعم شركاء هنقرستيشن\n\nجاري الاتصال بكم اخي \n\nنود إفادتكم بأنه سيتم إرسال استبيان تلقائي خاص بهذه التذكرة.\nتشير نجمة واحدة إلى أن مستوى الخدمة لم يكن مرضياً، بينما تشير خمس نجوم إلى أن مستوى الخدمة كان مرضياً جداً. ويساعدنا تقييمكم في تحسين جودة خدماتنا.\nشكراً لتواصلكم معنا، ونتمنى لكم الصحة والعافية.\nمع الشكر،\nعمر\nهنقرستيشن\nتفاصيل التواصل: 920033935\n\n\n\n\nType to search, or CTRL + ; to browse template\nSuggest templates\nAttach\nPreview\nSend",
+      "contactReason": "",
       "ticketSubject": "Hero",
-      "timestamp": "2026-11-22T11:13:14.314Z",
-      "vendorId": "198471"
+      "ticketQuery": "Hero\nCare\nDashboard\nCase Ticket\nSearch\nOnline\nEnglish\nO\nOmar [number] (VS-TP)\n25 min\nZeina Al Shamrani\nVendor\nZeina Al Shamrani\n12:39 pm (0 hrs ago)\n\nNone\nVendor request: الرجاء التواصل [number]\nFile url: None\nSubject: الفاتورة غير ظاهرة في البوابة\nVendor grids:\n- HPD1ZO\n- 47EU0I\nVendors: Sabya Fish - As Sanabel : [number], Abu Arish for Fish - As Sanabel : [number]\n\nOmar [number] (VS-TP)\n12:49 pm (0 hrs ago)\n\nشريكنا العزيز صبيا للأسماك\n\nشكراً لتواصلكم مع فريق دعم شركاء هنقرستيشن\n\nجاري الاتصال بكم اخي \n\nنود إفادتكم بأنه سيتم إرسال استبيان تلقائي خاص بهذه التذكرة.\nتشير نجمة واحدة إلى أن مستوى الخدمة لم يكن مرضياً، بينما تشير خمس نجوم إلى أن مستوى الخدمة كان مرضياً جداً. ويساعدنا تقييمكم في تحسين جودة خدماتنا.\nشكراً لتواصلكم معنا، ونتمنى لكم الصحة والعافية.\nمع الشكر،\nعمر\nهنقرستيشن\nتفاصيل التواصل: [number]\n\n\n\n\nType to search, or CTRL + ; to browse template\nSuggest templates\nAttach\nPreview\nSend",
+      "sentReply": "شريكنا العزيز صبيا للأسماك\n\nشكراً لتواصلكم مع فريق دعم شركاء هنقرستيشن بخصوص استفساركم حول الفواتير والتحويلات المالية.\nنود إفادتكم بأن مواعيد التحويلات المالية تتم وفقًا للجدول التالي:\n\n\nالدفعة الأولى : تشمل المبيعات من 1 إلى 15 من الشهر، على أن يتم تحويل المستحقات خلال الاسبوع الرابع من نفس الشهر، باستثناء يومي الجمعة والسبت.\nالدفعة الثانية : تشمل المبيعات من 16 إلى نهاية الشهر، على أن يتم تحويل المستحقات خلال الاسبوع الثاني من الشهر التالي، باستثناء يومي الجمعة والسبت.\n\n\nنود إفادتكم بأنه سيتم إرسال استبيان تلقائي خاص بهذه التذكرة.\nتشير نجمة واحدة إلى أن مستوى الخدمة لم يكن مرضياً، بينما تشير خمس نجوم إلى أن مستوى الخدمة كان مرضياً جداً. ويساعدنا تقييمكم في تحسين جودة خدماتنا.\nشكراً لتواصلكم معنا، ونتمنى لكم الصحة والعافية.\n\nمع الشكر،\nعمر\nهنقرستيشن\nتفاصيل التواصل: [number]",
+      "confidence": 95
     },
     {
-      "agentName": "عمر",
-      "confidence": 95,
-      "contactReason": "",
       "id": "exp_1795344552158",
       "matchedCaseId": 56,
       "matchedCaseTitle": "Vendor dues to delivery hero | مستحقات الشركاء لدى هنقرستيشن",
-      "orderId": "",
-      "portalValidations": [
-        {
-          "details": {
-            "path": "/operation/en/branches/155759"
-          },
-          "pageTitle": "Operation Portal",
-          "portal": "Operations Portal",
-          "query": "صبيا للأسماك",
-          "tabId": 171920411,
-          "timestamp": 1795344502143,
-          "type": "COPIED_DATA",
-          "url": "https://hungerstation.com/operation/en/branches/155759"
-        }
-      ],
-      "sentReply": "شريكنا العزيز صبيا للأسماك\n\nشكراً لتواصلكم مع فريق دعم شركاء هنقرستيشن\n\nجاري الاتصال بكم اخي \n\nنود إفادتكم بأنه سيتم إرسال استبيان تلقائي خاص بهذه التذكرة.\nتشير نجمة واحدة إلى أن مستوى الخدمة لم يكن مرضياً، بينما تشير خمس نجوم إلى أن مستوى الخدمة كان مرضياً جداً. ويساعدنا تقييمكم في تحسين جودة خدماتنا.\nشكراً لتواصلكم معنا، ونتمنى لكم الصحة والعافية.\nمع الشكر،\nعمر\nهنقرستيشن\nتفاصيل التواصل: 920033935",
-      "storeName": "",
-      "ticketQuery": "Hero\nCare\nDashboard\nCase Ticket\nSearch\nOnline\nEnglish\nO\nOmar 5477405 (VS-TP)\n1 min\nZeina Al Shamrani\nVendor\nZeina Al Shamrani\n12:39 pm (0 hrs ago)\n\nNone\nVendor request: الرجاء التواصل 0546695085\nFile url: None\nSubject: الفاتورة غير ظاهرة في البوابة\nVendor grids:\n- HPD1ZO\n- 47EU0I\nVendors: Sabya Fish - As Sanabel : 155759, Abu Arish for Fish - As Sanabel : 198471\n\nType to search, or CTRL + ; to browse template\nSuggest templates\nAttach\nPreview\nSend",
+      "contactReason": "",
       "ticketSubject": "Hero",
-      "timestamp": "2026-11-22T10:49:12.158Z",
-      "vendorId": "198471"
+      "ticketQuery": "Hero\nCare\nDashboard\nCase Ticket\nSearch\nOnline\nEnglish\nO\nOmar [number] (VS-TP)\n1 min\nZeina Al Shamrani\nVendor\nZeina Al Shamrani\n12:39 pm (0 hrs ago)\n\nNone\nVendor request: الرجاء التواصل [number]\nFile url: None\nSubject: الفاتورة غير ظاهرة في البوابة\nVendor grids:\n- HPD1ZO\n- 47EU0I\nVendors: Sabya Fish - As Sanabel : [number], Abu Arish for Fish - As Sanabel : [number]\n\nType to search, or CTRL + ; to browse template\nSuggest templates\nAttach\nPreview\nSend",
+      "sentReply": "شريكنا العزيز صبيا للأسماك\n\nشكراً لتواصلكم مع فريق دعم شركاء هنقرستيشن\n\nجاري الاتصال بكم اخي \n\nنود إفادتكم بأنه سيتم إرسال استبيان تلقائي خاص بهذه التذكرة.\nتشير نجمة واحدة إلى أن مستوى الخدمة لم يكن مرضياً، بينما تشير خمس نجوم إلى أن مستوى الخدمة كان مرضياً جداً. ويساعدنا تقييمكم في تحسين جودة خدماتنا.\nشكراً لتواصلكم معنا، ونتمنى لكم الصحة والعافية.\nمع الشكر،\nعمر\nهنقرستيشن\nتفاصيل التواصل: [number]",
+      "confidence": 95
     }
   ]
 }

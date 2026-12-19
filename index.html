@@ -50,9 +50,10 @@
         <!-- High-Performance SheetJS, JSZip & PDF.js CDNs -->
     <script>
     // Lazy-load heavy menu-studio libraries after first paint / on first interaction.
-    (function(){var libs=['https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js','https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js','https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js'];var done=false;function load(){if(done)return;done=true;libs.forEach(function(u){var s=document.createElement('script');s.src=u;s.defer=true;document.head.appendChild(s);});}window.addEventListener('pointerdown',load,{once:true});window.addEventListener('keydown',load,{once:true});if('requestIdleCallback' in window){requestIdleCallback(load,{timeout:2500});}else{setTimeout(load,1500);}})();
+    (function(){var libs=[['https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js','sha384-vtjasyidUo0kW94K5MXDXntzOJpQgBKXmE7e2Ga4LG0skTTLeBi97eFAXsqewJjw'],['https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js','sha384-+mbV2IY1Zk/X1p/nWllGySJSUN8uMs+gUAN10Or95UBH0fpj6GfKgPmgC5EXieXG'],['https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js','sha384-/1qUCSGwTur9vjf/z9lmu/eCUYbpOTgSjmpbMQZ1/CtX2v/WcAIKqRv+U1DUCG6e']];var done=false;function load(){if(done)return;done=true;libs.forEach(function(pair){var s=document.createElement('script');s.src=pair[0];s.integrity=pair[1];s.crossOrigin='anonymous';s.defer=true;document.head.appendChild(s);});}window.addEventListener('pointerdown',load,{once:true});window.addEventListener('keydown',load,{once:true});if('requestIdleCallback' in window){requestIdleCallback(load,{timeout:2500});}else{setTimeout(load,1500);}})();
     </script>
     <!-- AI-Powered Instant Support & Smart Triage Engine -->
+    <script>window.escapeHtml=function(v){return String(v==null?"":v).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});};</script>
     <script src="ai_smart_support.js"></script>
     <!-- Firebase SDK -->
     <script type="module">
@@ -5470,7 +5471,7 @@ function cleanArabicProcedure(text) {
                     btn.style.color = '#000';
                     btn.style.fontWeight = '800';
                     btn.style.boxShadow = '0 0 16px rgba(245, 158, 11, 0.4)';
-                    btn.innerHTML = `<i class="fa-solid fa-circle-check"></i> <span>${sm.title_arabic}</span>`;
+                    btn.innerHTML = `<i class="fa-solid fa-circle-check"></i> <span>${escapeHtml(sm.title_arabic)}</span>`;
                 } else {
                     btn.classList.remove('active-sub-macro');
                     btn.style.background = 'rgba(20, 28, 48, 0.7)';
@@ -5478,7 +5479,7 @@ function cleanArabicProcedure(text) {
                     btn.style.color = '#E2E8F0';
                     btn.style.fontWeight = '600';
                     btn.style.boxShadow = 'none';
-                    btn.innerHTML = `<i class="fa-solid fa-reply"></i> <span>${otherSm ? otherSm.title_arabic : ''}</span>`;
+                    btn.innerHTML = `<i class="fa-solid fa-reply"></i> <span>${escapeHtml(otherSm ? otherSm.title_arabic : '')}</span>`;
                 }
             });
 
@@ -7218,7 +7219,7 @@ ${invoiceGuideHtml || ""}
                                 const icon = isSelected ? '<i class="fa-solid fa-circle-check"></i>' : `<i class="fa-solid fa-reply"></i>`;
                                 return `
                                     <button type="button" onclick="selectSubMacro(${idx})" id="subMacroBtn_${idx}" class="sub-macro-pill ${isSelected ? 'active-sub-macro' : ''}" style="background: ${bg}; border: 1.5px solid ${border}; color: ${color}; font-weight: ${weight}; padding: 7px 12px; border-radius: 8px; font-size: 0.8rem; cursor: pointer; transition: all 0.2s; display: inline-flex; align-items: center; gap: 6px; ${glow}">
-                                        ${icon} <span>${sm.title_arabic}</span>
+                                        ${icon} <span>${escapeHtml(sm.title_arabic)}</span>
                                     </button>
                                 `;
                             }).join('')}
@@ -14612,7 +14613,7 @@ function handleWhispererSpeech(text) {
         if (spokenScript.length > 250) spokenScript = spokenScript.slice(0, 240) + '...';
         
         if (promptBox) {
-            promptBox.innerHTML = `<strong>"يا هلا وحياك الله شريكنا العزيز.. ${spokenScript}"</strong>`;
+            promptBox.innerHTML = `<strong>"يا هلا وحياك الله شريكنا العزيز.. ${escapeHtml(spokenScript)}"</strong>`;
         }
 
         // Render Tailored Objections
@@ -15598,7 +15599,7 @@ function checkLegalComplianceShield() {
 
     const violation = forbidden.find(f => text.includes(f.word));
     if (violation) {
-        badge.innerHTML = `⚠️ تنبيه رقابي (QA): ${violation.reason}`;
+        badge.innerHTML = `⚠️ تنبيه رقابي (QA): ${escapeHtml(violation.reason)}`;
         badge.style.background = 'rgba(239, 68, 68, 0.25)';
         badge.style.borderColor = '#EF4444';
         badge.style.color = '#FCA5A5';
@@ -18870,7 +18871,7 @@ function toggleMainVoiceRecording() {
                         const matched = matchBilingualKnowledgeIntent(cleanedBilingual);
                         if (matched && hudIntentBox && hudIntentText) {
                             hudIntentBox.style.display = 'flex';
-                            hudIntentText.innerHTML = `تم استيعاب الحالة: <strong style="color: #38BDF8;">#${matched.id} - ${matched.case_title}</strong> (${matched.title_arabic || matched.case_title})`;
+                            hudIntentText.innerHTML = `تم استيعاب الحالة: <strong style="color: #38BDF8;">#${escapeHtml(matched.id)} - ${escapeHtml(matched.case_title)}</strong> (${matched.title_arabic || matched.case_title})`;
                         }
                     }
                 } catch(e) {}
@@ -20127,7 +20128,7 @@ Thank you for your understanding and cooperation.`;
             const storeCheckEl = document.getElementById('qaCheckStore');
             if (storeCheckEl) {
                 if (trimmed) {
-                    storeCheckEl.innerHTML = `<span style="color: #6EE7B7;">اسم المتجر مخصص (${trimmed}) ✅</span>`;
+                    storeCheckEl.innerHTML = `<span style="color: #6EE7B7;">اسم المتجر مخصص (${escapeHtml(trimmed)}) ✅</span>`;
                 } else {
                     storeCheckEl.innerHTML = `<span style="color: #FCD34D;">شريك عام (غير مخصص لمتجر) ⚠️</span>`;
                 }
