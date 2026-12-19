@@ -1,0 +1,28 @@
+name: Checks
+on: [push, pull_request]
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: JS syntax
+        run: |
+          for f in *.js api/*.js api_proxy/*.js; do node --check "$f"; done
+      - name: No duplicate static IDs in index.html
+        run: |
+          python3 - <<'PY'
+          import re, collections, sys
+          lines=open('index.html').read().splitlines()
+          in_script=False; ids=collections.Counter()
+          for l in lines:
+              if '<script' in l and 'src=' not in l: in_script=True
+              if not in_script:
+                  ids.update(re.findall(r'id="([^"]+)"', l))
+              if '</script>' in l: in_script=False
+          dups={k:v for k,v in ids.items() if v>1}
+          print('duplicate static ids:', dups or 'none')
+          sys.exit(1 if dups else 0)
+          PY
+      - name: No hardcoded keys
+        run: |
+          ! grep -RInE 'AIza[0-9A-Za-z_-]{20,}|sk-[A-Za-z0-9]{20,}|Bearer [A-Za-z0-9._-]{16,}' --include='*.html' --include='*.js' --include='*.json' . --exclude-dir=.git

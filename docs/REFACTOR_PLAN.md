@@ -13,6 +13,13 @@ No hardcoded keys found; API keys via env/user settings; CORS allowlists present
 - Buttons get `aria-label` from their text; missing `img alt` fixed. README added.
 
 ## Phase 1 — correctness & security (no visual change)
+Status 2026-12-19: duplicate-ID item re-audited — 0 duplicate IDs in static HTML; the 25
+textual repeats live in JS template strings that replace the static block, or in mutually
+exclusive branches. CI now guards static duplicates. `escapeHtml()` added and applied to
+user/KB-derived innerHTML interpolations; SRI hashes pinned on all three CDN libs.
+Open decision: `omar_real_ground_truth_memory.json` exemplars carry orderId, vendorId,
+storeName, ticket text and sent replies, and the file is fetched client-side = public.
+Confirm that is acceptable, or move seeding behind an authenticated API.
 1. De-duplicate UI blocks: find which copy of each duplicated ID is live, delete or rename the
    other, add a CI check that fails on duplicate IDs.
 2. XSS: add `escapeHtml()` and route every `innerHTML` that interpolates vendor/customer text
