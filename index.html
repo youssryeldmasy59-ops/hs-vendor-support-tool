@@ -48,9 +48,10 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
         <!-- High-Performance SheetJS, JSZip & PDF.js CDNs -->
-    <script defer src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
-    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
-    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script>
+    // Lazy-load heavy menu-studio libraries after first paint / on first interaction.
+    (function(){var libs=['https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js','https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js','https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js'];var done=false;function load(){if(done)return;done=true;libs.forEach(function(u){var s=document.createElement('script');s.src=u;s.defer=true;document.head.appendChild(s);});}window.addEventListener('pointerdown',load,{once:true});window.addEventListener('keydown',load,{once:true});if('requestIdleCallback' in window){requestIdleCallback(load,{timeout:2500});}else{setTimeout(load,1500);}})();
+    </script>
     <!-- AI-Powered Instant Support & Smart Triage Engine -->
     <script src="ai_smart_support.js"></script>
     <!-- Firebase SDK -->
@@ -149,7 +150,7 @@
             </div>
 
             <div id="imagePreviewContainer" style="display: none; flex-direction: column; gap: 14px;">
-                <img id="sourceImagePreview" style="max-height: 180px; object-fit: contain; border-radius: 8px; border: 1px solid var(--border-color);">
+                <img alt="" id="sourceImagePreview" style="max-height: 180px; object-fit: contain; border-radius: 8px; border: 1px solid var(--border-color);">
                 
                 <div style="display: flex; flex-direction: column; gap: 10px;">
                     <!-- Preset Options matching exact user specs -->
@@ -23861,5 +23862,6 @@ function updateOmarPersonalGreeting() {
 window.addEventListener('DOMContentLoaded', updateOmarPersonalGreeting);
 setTimeout(updateOmarPersonalGreeting, 300);
 </script>
+<script>document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('button:not([aria-label])').forEach(function(b){var t=(b.title||b.textContent||'').trim().replace(/\s+/g,' ');if(t)b.setAttribute('aria-label',t.slice(0,80));});});</script>
 </body>
 </html>

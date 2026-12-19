@@ -7,7 +7,7 @@ redirects = []
 [functions."*"]
 
 [build]
-publish = "/Users/usefelbedwehy/Downloads/vendor_support_app"
+publish = "."
 publishOrigin = "default"
 
 [build.environment]
