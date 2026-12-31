@@ -3183,3 +3183,19 @@ a{color:#E6A800;}
 ::-webkit-scrollbar{width:10px;height:10px}
 ::-webkit-scrollbar-thumb{background:rgba(128,128,128,.4);border-radius:8px}
 ::-webkit-scrollbar-track{background:transparent}
+
+/* Header fix: text buttons are pills, never fixed circles */
+.main-header{display:flex !important;flex-wrap:wrap !important;align-items:center !important;
+  gap:12px 18px !important;padding:14px 20px !important;height:auto !important;}
+.logo-area{display:flex !important;align-items:center !important;gap:12px !important;flex:1 1 auto !important;min-width:280px !important;}
+.logo-title h1{font-size:1.25rem !important;margin:0 !important;white-space:nowrap !important;}
+.logo-title p{margin:2px 0 0 !important;font-size:.8rem !important;color:var(--text-muted) !important;}
+.version-badge{display:none !important;}
+.header-controls{display:flex !important;flex-wrap:wrap !important;align-items:center !important;
+  gap:8px !important;flex:0 1 auto !important;}
+.header-btn{width:auto !important;height:auto !important;border-radius:999px !important;
+  padding:8px 14px !important;display:inline-flex !important;align-items:center !important;
+  gap:7px !important;white-space:nowrap !important;font-size:.82rem !important;
+  background:var(--bg-card-hover) !important;color:var(--text-main) !important;}
+.header-btn i{font-size:14px !important;}
+.theme-toggle-btn{width:42px !important;height:42px !important;border-radius:50% !important;padding:0 !important;}
