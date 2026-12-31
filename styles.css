@@ -3135,54 +3135,51 @@ header.main-header {
     background: rgba(245, 158, 11, 0.06) !important;
 }
 
-/* ===== Facebook-style design system (2026-12-31) =====
-   One consistent language: flat surfaces, soft shadows, circular
-   icon buttons, blue primary, no neon/glow. */
+
+/* ===== Refined design system (2026-12-31) =====
+   Calm, consistent, pleasant to open: warm HungerStation yellow
+   used sparingly, flat surfaces, soft depth, round icon chips. */
 :root{
-  --primary:#1877F2 !important; --primary-hover:#166FE5 !important;
-  --primary-glow:rgba(24,119,242,.18) !important;
-  --bg-body:#18191A !important; --bg-card:#242526 !important;
-  --bg-card-hover:#3A3B3C !important;
-  --text-main:#E4E6EB !important; --text-muted:#B0B3B8 !important;
-  --card-subtle-bg:rgba(24,119,242,.08) !important;
+  --primary:#FFC400 !important; --primary-hover:#FFD23F !important;
+  --primary-glow:rgba(255,196,0,.16) !important;
+  --bg-body:#0F1115 !important; --bg-card:#1A1D23 !important;
+  --bg-card-hover:#23272F !important;
+  --text-main:#F5F6F8 !important; --text-muted:#9BA3AF !important;
+  --card-subtle-bg:rgba(255,196,0,.07) !important;
 }
 body.light-mode, html.light-mode{
-  --bg-body:#F0F2F5 !important; --bg-card:#FFFFFF !important;
-  --bg-card-hover:#F5F6F7 !important;
-  --text-main:#050505 !important; --text-muted:#65676B !important;
+  --bg-body:#F6F7F9 !important; --bg-card:#FFFFFF !important;
+  --bg-card-hover:#F1F3F6 !important;
+  --text-main:#14161A !important; --text-muted:#6B7280 !important;
 }
 body{background:var(--bg-body) !important;color:var(--text-main) !important;
-  font-family:"Segoe UI",Cairo,system-ui,-apple-system,sans-serif !important;
-  letter-spacing:0 !important;}
-*{text-shadow:none !important;box-shadow:none;}
+  font-family:Cairo,"Segoe UI",system-ui,-apple-system,sans-serif !important;
+  letter-spacing:0 !important;line-height:1.65 !important;}
+*{text-shadow:none !important;}
 .main-header,header{background:var(--bg-card) !important;
-  border-bottom:1px solid rgba(128,128,128,.18) !important;
-  backdrop-filter:none !important;}
+  border-bottom:1px solid rgba(128,128,128,.16) !important;backdrop-filter:none !important;}
 .card,.panel,.modal-card,.case-item,.stat-card,[class*="card"]{
-  background:var(--bg-card) !important;border:1px solid rgba(128,128,128,.14) !important;
-  border-radius:12px !important;
-  box-shadow:0 1px 2px rgba(0,0,0,.18) !important;}
-button,.btn,.header-btn,.ws-tab-btn{
-  border-radius:8px !important;font-family:inherit !important;
-  font-weight:600 !important;transition:background .15s ease !important;}
-button:hover,.btn:hover{background:var(--bg-card-hover);}
+  background:var(--bg-card) !important;border:1px solid rgba(128,128,128,.13) !important;
+  border-radius:16px !important;box-shadow:0 2px 10px rgba(0,0,0,.14) !important;}
+button,.btn,.ws-tab-btn{border-radius:12px !important;font-family:inherit !important;
+  font-weight:700 !important;transition:background .15s ease,transform .1s ease !important;}
+button:active,.btn:active{transform:scale(.98);}
 .btn-generate,.btn-primary,[class*="primary-btn"]{
-  background:#1877F2 !important;color:#fff !important;border:none !important;}
-.btn-generate:hover,.btn-primary:hover{background:#166FE5 !important;}
-/* Circular Facebook-style icon buttons */
+  background:linear-gradient(135deg,#FFD23F,#FFC400) !important;color:#1A1A1A !important;
+  border:none !important;box-shadow:0 4px 14px rgba(255,196,0,.28) !important;}
 .header-btn,.icon-btn,.theme-toggle-btn{
-  width:40px !important;height:40px !important;border-radius:50% !important;
+  width:42px !important;height:42px !important;border-radius:50% !important;
   background:var(--bg-card-hover) !important;color:var(--text-main) !important;
   display:inline-flex !important;align-items:center !important;justify-content:center !important;
   border:none !important;padding:0 !important;}
+.header-btn:hover,.icon-btn:hover{background:rgba(255,196,0,.18) !important;}
 .header-btn i,.icon-btn i{font-size:17px !important;color:inherit !important;}
-input,textarea,select{
-  background:var(--bg-card-hover) !important;color:var(--text-main) !important;
-  border:1px solid transparent !important;border-radius:20px !important;
-  padding:10px 16px !important;font-family:inherit !important;}
-input:focus,textarea:focus,select:focus{
-  outline:none !important;border-color:#1877F2 !important;background:var(--bg-card) !important;}
-a{color:#1877F2;}
+input,textarea,select{background:var(--bg-card-hover) !important;color:var(--text-main) !important;
+  border:1.5px solid transparent !important;border-radius:14px !important;
+  padding:11px 16px !important;font-family:inherit !important;}
+input:focus,textarea:focus,select:focus{outline:none !important;
+  border-color:#FFC400 !important;background:var(--bg-card) !important;}
+a{color:#E6A800;}
 ::-webkit-scrollbar{width:10px;height:10px}
-::-webkit-scrollbar-thumb{background:rgba(128,128,128,.45);border-radius:8px}
+::-webkit-scrollbar-thumb{background:rgba(128,128,128,.4);border-radius:8px}
 ::-webkit-scrollbar-track{background:transparent}
