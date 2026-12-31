@@ -100,7 +100,7 @@
             } catch(e) {}
             let htmlContent = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
             if (cssContent) {
-                htmlContent = htmlContent.replace('<link rel="stylesheet" href="styles.css">', '<style>\n' + cssContent + '\n</style>');
+                htmlContent = htmlContent.replace('<link rel="stylesheet" href="styles.css?v=20261231b">', '<style>\n' + cssContent + '\n</style>');
             }
             const blob = new Blob([htmlContent], { type: "text/html;charset=utf-8" });
             const url = URL.createObjectURL(blob);
