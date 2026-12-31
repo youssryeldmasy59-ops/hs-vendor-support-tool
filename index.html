@@ -135,36 +135,7 @@ textarea{min-height:140px!important}
     <link rel="stylesheet" href="styles.css">
     <link rel="manifest" href="manifest.webmanifest">
     <meta name="theme-color" content="#FFC400">
-<style id="visual-reset">
-*{background-image:none!important;box-shadow:none!important;text-shadow:none!important}
-body{background:#000!important;color:#EDEDED!important;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif!important}
-.main-header,.workspace-tabs,.card,.panel,.modal-card,.case-item,.stat-card,[class*="card"],[class*="banner"]{background:#0A0A0A!important;border:1px solid #333!important;border-radius:8px!important}
-button,.btn,.header-btn,.ws-tab-btn,a.header-btn{background:#0A0A0A!important;color:#EDEDED!important;border:1px solid #333!important;border-radius:999px!important}
-button:hover,.btn:hover,.header-btn:hover,.ws-tab-btn:hover{background:#1A1A1A!important;border-color:#555!important}
-.btn-generate{background:#EDEDED!important;color:#000!important;border:none!important;font-weight:700!important}
-.ws-tab-btn.active{border-color:#EDEDED!important;color:#fff!important}
-i[class*="fa-"]{color:#888!important}
-.btn-generate i{color:#000!important}
-input,textarea,select{background:#0A0A0A!important;color:#EDEDED!important;border:1px solid #333!important;border-radius:8px!important}
-input:focus,textarea:focus,select:focus{border-color:#888!important;outline:none!important}
-h1,h2,h3,h4{color:#EDEDED!important}
-p,small{color:#888!important}
-a{color:#EDEDED!important}
-[class*="badge"],[class*="pill"],[class*="chip"]{background:#1A1A1A!important;color:#888!important;border:1px solid #333!important}
-::-webkit-scrollbar-thumb{background:#333!important}
 
-/* Layout smoothing: icon placement + rhythm */
-body{padding:20px!important}
-.main-header{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:14px!important;padding:18px 20px!important;margin-bottom:14px!important}
-.logo-area{display:flex!important;align-items:center!important;gap:12px!important}
-.header-controls{display:flex!important;flex-wrap:wrap!important;gap:8px!important;align-items:center!important}
-.header-btn,button,.btn{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;padding:9px 16px!important;font-size:13px!important;line-height:1!important}
-.header-btn i,button i{font-size:14px!important;width:16px!important;text-align:center!important;flex:none!important}
-.workspace-tabs{display:grid!important;grid-template-columns:repeat(5,1fr)!important;gap:8px!important;padding:10px!important;margin-bottom:14px!important}
-.ws-tab-btn{width:100%!important;padding:12px 8px!important}
-.card,.panel{padding:20px!important;margin-bottom:14px!important}
-input,textarea,select{padding:12px 14px!important}
-</style>
 </head>
 <body>
 
@@ -18183,7 +18154,7 @@ window.addEventListener('beforeinstallprompt', (e) => {
 
 if (typeof navigator !== 'undefined' && 'serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
     window.addEventListener('load', () => {
-        navigator.serviceWorker.register('./sw.js?v=50')
+        navigator.serviceWorker.register('./sw.js?v=51')
             .then(() => console.log('✓ Service Worker Registered successfully.'))
             .catch(err => console.log('SW registration error:', err));
     });
@@ -22634,7 +22605,7 @@ window.closeOpsMenu = closeOpsMenu;
     </div>
 
 
-    <!-- PWA Service Worker handled by sw.js?v=50 -->
+    <!-- PWA Service Worker handled by sw.js?v=51 -->
 
 
     <!-- 🤖 CLOUD AI SETTINGS & MODEL CONFIGURATION MODAL -->
@@ -23938,5 +23909,34 @@ window.addEventListener('DOMContentLoaded', updateOmarPersonalGreeting);
 setTimeout(updateOmarPersonalGreeting, 300);
 </script>
 <script>document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('button:not([aria-label])').forEach(function(b){var t=(b.title||b.textContent||'').trim().replace(/\s+/g,' ');if(t)b.setAttribute('aria-label',t.slice(0,80));});});</script>
-</body>
+<style id="visual-reset">
+*{background-image:none!important;box-shadow:none!important;text-shadow:none!important}
+body{background:#000!important;color:#EDEDED!important;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif!important}
+.main-header,.workspace-tabs,.card,.panel,.modal-card,.case-item,.stat-card,[class*="card"],[class*="banner"]{background:#0A0A0A!important;border:1px solid #333!important;border-radius:8px!important}
+button,.btn,.header-btn,.ws-tab-btn,a.header-btn{background:#0A0A0A!important;color:#EDEDED!important;border:1px solid #333!important;border-radius:999px!important}
+button:hover,.btn:hover,.header-btn:hover,.ws-tab-btn:hover{background:#1A1A1A!important;border-color:#555!important}
+.btn-generate{background:#EDEDED!important;color:#000!important;border:none!important;font-weight:700!important}
+.ws-tab-btn.active{border-color:#EDEDED!important;color:#fff!important}
+i[class*="fa-"]{color:#888!important}
+.btn-generate i{color:#000!important}
+input,textarea,select{background:#0A0A0A!important;color:#EDEDED!important;border:1px solid #333!important;border-radius:8px!important}
+input:focus,textarea:focus,select:focus{border-color:#888!important;outline:none!important}
+h1,h2,h3,h4{color:#EDEDED!important}
+p,small{color:#888!important}
+a{color:#EDEDED!important}
+[class*="badge"],[class*="pill"],[class*="chip"]{background:#1A1A1A!important;color:#888!important;border:1px solid #333!important}
+::-webkit-scrollbar-thumb{background:#333!important}
+
+/* Layout smoothing: icon placement + rhythm */
+body{padding:20px!important}
+.main-header{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:14px!important;padding:18px 20px!important;margin-bottom:14px!important}
+.logo-area{display:flex!important;align-items:center!important;gap:12px!important}
+.header-controls{display:flex!important;flex-wrap:wrap!important;gap:8px!important;align-items:center!important}
+.header-btn,button,.btn{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;padding:9px 16px!important;font-size:13px!important;line-height:1!important}
+.header-btn i,button i{font-size:14px!important;width:16px!important;text-align:center!important;flex:none!important}
+.workspace-tabs{display:grid!important;grid-template-columns:repeat(5,1fr)!important;gap:8px!important;padding:10px!important;margin-bottom:14px!important}
+.ws-tab-btn{width:100%!important;padding:12px 8px!important}
+.card,.panel{padding:20px!important;margin-bottom:14px!important}
+input,textarea,select{padding:12px 14px!important}
+</style></body>
 </html>
