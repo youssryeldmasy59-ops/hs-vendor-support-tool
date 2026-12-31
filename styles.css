@@ -3167,7 +3167,7 @@ button:active,.btn:active{transform:scale(.98);}
 .btn-generate,.btn-primary,[class*="primary-btn"]{
   background:linear-gradient(135deg,#FFD23F,#FFC400) !important;color:#1A1A1A !important;
   border:none !important;box-shadow:0 4px 14px rgba(255,196,0,.28) !important;}
-.header-btn,.icon-btn,.theme-toggle-btn{
+.icon-btn,.theme-toggle-btn{
   width:42px !important;height:42px !important;border-radius:50% !important;
   background:var(--bg-card-hover) !important;color:var(--text-main) !important;
   display:inline-flex !important;align-items:center !important;justify-content:center !important;

@@ -100,7 +100,7 @@
             } catch(e) {}
             let htmlContent = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
             if (cssContent) {
-                htmlContent = htmlContent.replace('<link rel="stylesheet" href="styles.css?v=20261231b">', '<style>\n' + cssContent + '\n</style>');
+                htmlContent = htmlContent.replace('<link rel="stylesheet" href="styles.css?v=20261231c">', '<style>\n' + cssContent + '\n</style>');
             }
             const blob = new Blob([htmlContent], { type: "text/html;charset=utf-8" });
             const url = URL.createObjectURL(blob);
@@ -18133,7 +18133,7 @@ window.addEventListener('beforeinstallprompt', (e) => {
 
 if (typeof navigator !== 'undefined' && 'serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
     window.addEventListener('load', () => {
-        navigator.serviceWorker.register('./sw.js?v=43')
+        navigator.serviceWorker.register('./sw.js?v=44')
             .then(() => console.log('✓ Service Worker Registered successfully.'))
             .catch(err => console.log('SW registration error:', err));
     });
@@ -22584,7 +22584,7 @@ window.closeOpsMenu = closeOpsMenu;
     </div>
 
 
-    <!-- PWA Service Worker handled by sw.js?v=43 -->
+    <!-- PWA Service Worker handled by sw.js?v=44 -->
 
 
     <!-- 🤖 CLOUD AI SETTINGS & MODEL CONFIGURATION MODAL -->
