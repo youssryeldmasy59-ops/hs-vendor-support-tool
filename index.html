@@ -117,13 +117,21 @@
     <meta name="theme-color" content="#FFC400">
 <style id="visual-reset">
 *{background-image:none!important;box-shadow:none!important;text-shadow:none!important}
-body{background:#101216!important;color:#F4F5F7!important}
-button,.btn,.header-btn,.ws-tab-btn,a.header-btn{background:#1F232B!important;color:#F4F5F7!important;border:1px solid rgba(255,255,255,.08)!important;border-radius:10px!important}
-.btn-generate{background:#FFC400!important;color:#141414!important;border:none!important}
-.main-header,.workspace-tabs,.card,.panel,.modal-card,.case-item,.stat-card{background:#171A20!important;border:1px solid rgba(255,255,255,.08)!important}
-i[class*="fa-"]{color:#9AA1AD!important}
-.btn-generate i{color:#141414!important}
-input,textarea,select{background:#12141A!important;color:#F4F5F7!important;border:1px solid rgba(255,255,255,.08)!important}
+body{background:#000!important;color:#EDEDED!important;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif!important}
+.main-header,.workspace-tabs,.card,.panel,.modal-card,.case-item,.stat-card,[class*="card"],[class*="banner"]{background:#0A0A0A!important;border:1px solid #333!important;border-radius:8px!important}
+button,.btn,.header-btn,.ws-tab-btn,a.header-btn{background:#0A0A0A!important;color:#EDEDED!important;border:1px solid #333!important;border-radius:999px!important}
+button:hover,.btn:hover,.header-btn:hover,.ws-tab-btn:hover{background:#1A1A1A!important;border-color:#555!important}
+.btn-generate{background:#EDEDED!important;color:#000!important;border:none!important;font-weight:700!important}
+.ws-tab-btn.active{border-color:#EDEDED!important;color:#fff!important}
+i[class*="fa-"]{color:#888!important}
+.btn-generate i{color:#000!important}
+input,textarea,select{background:#0A0A0A!important;color:#EDEDED!important;border:1px solid #333!important;border-radius:8px!important}
+input:focus,textarea:focus,select:focus{border-color:#888!important;outline:none!important}
+h1,h2,h3,h4{color:#EDEDED!important}
+p,small{color:#888!important}
+a{color:#EDEDED!important}
+[class*="badge"],[class*="pill"],[class*="chip"]{background:#1A1A1A!important;color:#888!important;border:1px solid #333!important}
+::-webkit-scrollbar-thumb{background:#333!important}
 </style>
 </head>
 <body>
@@ -18143,7 +18151,7 @@ window.addEventListener('beforeinstallprompt', (e) => {
 
 if (typeof navigator !== 'undefined' && 'serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
     window.addEventListener('load', () => {
-        navigator.serviceWorker.register('./sw.js?v=46')
+        navigator.serviceWorker.register('./sw.js?v=47')
             .then(() => console.log('✓ Service Worker Registered successfully.'))
             .catch(err => console.log('SW registration error:', err));
     });
@@ -22594,7 +22602,7 @@ window.closeOpsMenu = closeOpsMenu;
     </div>
 
 
-    <!-- PWA Service Worker handled by sw.js?v=46 -->
+    <!-- PWA Service Worker handled by sw.js?v=47 -->
 
 
     <!-- 🤖 CLOUD AI SETTINGS & MODEL CONFIGURATION MODAL -->
