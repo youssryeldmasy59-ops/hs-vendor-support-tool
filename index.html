@@ -106,6 +106,20 @@ html,body{overflow-x:hidden!important;max-width:100vw!important}
 *{min-width:0!important;box-sizing:border-box!important}
 .app-container{max-width:1440px!important;margin:0 auto!important;width:100%!important}
 img,table{max-width:100%!important}
+
+/* Audit fixes 2026-12-31 */
+*{color:inherit}
+body{color:#EDEDED!important}
+span,div,p,small,label,li,td,th{color:#C9C9C9!important}
+h1,h2,h3,h4,b,strong{color:#EDEDED!important}
+.btn-generate,.btn-generate *{color:#000!important}
+.app-container,.main-header,.workspace-tabs{width:100%!important;max-width:100%!important}
+.main-header{padding:14px 18px!important;gap:10px!important}
+.motivation-greeting-card,.motivation-stats-card{padding:12px 16px!important}
+.hero-quote{display:none!important}
+.greeting-row{margin:0!important}
+.stat-pill{padding:6px 10px!important}
+textarea{min-height:140px!important}
 </style>');
             }
             const blob = new Blob([htmlContent], { type: "text/html;charset=utf-8" });
@@ -18169,7 +18183,7 @@ window.addEventListener('beforeinstallprompt', (e) => {
 
 if (typeof navigator !== 'undefined' && 'serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
     window.addEventListener('load', () => {
-        navigator.serviceWorker.register('./sw.js?v=49')
+        navigator.serviceWorker.register('./sw.js?v=50')
             .then(() => console.log('✓ Service Worker Registered successfully.'))
             .catch(err => console.log('SW registration error:', err));
     });
@@ -22620,7 +22634,7 @@ window.closeOpsMenu = closeOpsMenu;
     </div>
 
 
-    <!-- PWA Service Worker handled by sw.js?v=49 -->
+    <!-- PWA Service Worker handled by sw.js?v=50 -->
 
 
     <!-- 🤖 CLOUD AI SETTINGS & MODEL CONFIGURATION MODAL -->
