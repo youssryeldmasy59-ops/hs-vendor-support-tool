@@ -1,4 +1,4 @@
-const CACHE_NAME = 'hs-vendor-suite-v44-20261231';
+const CACHE_NAME = 'hs-vendor-suite-v45-20261231';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();

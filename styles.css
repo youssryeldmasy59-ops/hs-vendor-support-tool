@@ -3199,3 +3199,26 @@ a{color:#E6A800;}
   background:var(--bg-card-hover) !important;color:var(--text-main) !important;}
 .header-btn i{font-size:14px !important;}
 .theme-toggle-btn{width:42px !important;height:42px !important;border-radius:50% !important;padding:0 !important;}
+
+/* ===== Total visual reset (2026-12-31) =====
+   One accent, neutral surfaces, no rainbow gradients or glow. */
+:root{--accent:#FFC400;--ink:#F4F5F7;--muted:#9AA1AD;--surface:#171A20;--surface2:#1F232B;--line:rgba(255,255,255,.08);}
+body{background:#101216 !important;color:var(--ink) !important;}
+*{background-image:none !important;box-shadow:none !important;text-shadow:none !important;}
+.main-header,.workspace-tabs,[class*="banner"],.card,.panel,.modal-card,.case-item,.stat-card,[class*="card"]{
+  background:var(--surface) !important;border:1px solid var(--line) !important;border-radius:14px !important;}
+button,.btn,.header-btn,.ws-tab-btn,a.header-btn{
+  background:var(--surface2) !important;color:var(--ink) !important;
+  border:1px solid var(--line) !important;border-radius:10px !important;}
+button:hover,.btn:hover,.header-btn:hover,.ws-tab-btn:hover{background:#262B34 !important;}
+.btn-generate{background:var(--accent) !important;color:#141414 !important;border:none !important;font-weight:800 !important;}
+.ws-tab-btn.active,[class*="tab"].active{border-color:var(--accent) !important;color:var(--accent) !important;}
+i[class*="fa-"]{color:var(--muted) !important;}
+.btn-generate i{color:#141414 !important;}
+input,textarea,select{background:#12141A !important;color:var(--ink) !important;
+  border:1px solid var(--line) !important;border-radius:12px !important;}
+input:focus,textarea:focus,select:focus{border-color:var(--accent) !important;outline:none !important;}
+h1,h2,h3,h4{color:var(--ink) !important;}
+p,small,.text-muted{color:var(--muted) !important;}
+a{color:var(--accent) !important;}
+[class*="badge"],[class*="pill"],[class*="chip"]{background:var(--surface2) !important;color:var(--muted) !important;border:1px solid var(--line) !important;}
